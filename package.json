@@ -1,0 +1,21 @@
+{
+  "name": "without-the-words",
+  "version": "0.1.0",
+  "description": "Research4Humans interactive lab: what survives in a voice when you don't know the language, and what dies when AI flattens speech to text.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "smoke-test": "node scripts/smoke-test.mjs",
+    "generate-pack": "node scripts/generate-starter-pack.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.11.0",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

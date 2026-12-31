@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "soy-air-zskhn",
+    "production": "soy-air-zskhn"
+  }
+}

@@ -1,0 +1,2034 @@
+{
+  "generatedAt": "2026-12-31T23:05:30.439Z",
+  "models": {
+    "tts": "gemini-3.8-flash-tts",
+    "ttsLite": "gemini-3.8-flash-lite-tts",
+    "transcribe": "gemini-transcribe-1",
+    "decision": "gemini-decision-2",
+    "liveTranslate": "gemini-4-live-translate",
+    "text": "gemini-helium",
+    "textFallback": "gemini-3.5-flash-lite"
+  },
+  "provenanceNote": "All starter clips are freshly synthesized, cleared audio generated exclusively for Without the Words. No participant recordings or IRB study stimuli are included.",
+  "clips": [
+    {
+      "id": "ja-hesitant",
+      "languageCode": "ja-JP",
+      "langTag": "ja",
+      "languageName": "Japanese",
+      "nativeLanguageName": "日本語",
+      "targetStance": "hesitant_uncertain",
+      "targetStanceLabel": "Hesitant / Uncertain",
+      "voice": "Kore",
+      "highGapFocus": true,
+      "script": "ええと…はい、それで大丈夫です。うまくいくと思います。",
+      "romanization": "Eeto... hai, sore de daijoubu desu. Umaku iku to omoimasu.",
+      "englishGloss": "Um... yes, that is fine. I think it will go well.",
+      "designNote": "Once \"um\" is cleaned out, the text reads like confident agreement—only the pauses and trailing cadence reveal real doubt.",
+      "audioUrl": "/assets/clips/ja-hesitant.wav",
+      "durationSec": 8.07,
+      "sha256": "00d1b64144e04569f6b39c4e528af5edcdb31aa4e44b1c84c2369692e7887768",
+      "transcription": {
+        "verbatimText": "えっと、はい、それで大丈夫です。うまくいくと思います。",
+        "smartText": "はい、それで大丈夫です。うまくいくと思います。",
+        "words": [
+          {
+            "word": "え",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "っ",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "と、",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "は",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "い、",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "そ",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "れ",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "で",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "大",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "丈",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "夫",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "で",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "す。",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "う",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "ま",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "く",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "い",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "く",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "と",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "思",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "い",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "ま",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "す。",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "えっと、はい、それで大丈夫です。うまくいくと思います。",
+          "smartText": "はい、それで大丈夫です。うまくいくと思います。",
+          "removedTokens": [
+            "えっと、はい、それで大丈夫です。うまくいくと思います。"
+          ],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "えっと、はい、それで大丈夫です。うまくいくと思います。",
+              "status": "stripped"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.717,
+          "probabilities": {
+            "hesitant_uncertain": 0.201,
+            "polite_refusal": 0.026,
+            "playful_skepticism": 0.039,
+            "urgent_warning": 0.016,
+            "warm_reassurance": 0.717
+          },
+          "tensionProb": 0.136,
+          "certaintyScore": 2.694083508963704,
+          "certaintyConfidence": 0.71
+        },
+        "audioOnly": {
+          "choice": "hesitant_uncertain",
+          "choiceLabel": "Hesitant / Uncertain",
+          "confidence": 0.673,
+          "probabilities": {
+            "hesitant_uncertain": 0.673,
+            "polite_refusal": 0.029,
+            "playful_skepticism": 0.053,
+            "urgent_warning": 0.016,
+            "warm_reassurance": 0.229
+          },
+          "tensionProb": 0.642,
+          "certaintyScore": 1.4464080101277135,
+          "certaintyConfidence": 0.558
+        },
+        "combined": {
+          "choice": "hesitant_uncertain",
+          "choiceLabel": "Hesitant / Uncertain",
+          "confidence": 0.791,
+          "probabilities": {
+            "hesitant_uncertain": 0.791,
+            "polite_refusal": 0.021,
+            "playful_skepticism": 0.038,
+            "urgent_warning": 0.012,
+            "warm_reassurance": 0.138
+          },
+          "tensionProb": 0.479,
+          "certaintyScore": 1.4335939702443619,
+          "certaintyConfidence": 0.572
+        },
+        "transcriptGap": 0.489,
+        "transcriptGapPct": 49,
+        "decisionFlipped": true
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ja-hesitant-expressive-en.wav",
+          "sha256": "885fb03d1b4ec5857d1647eb5d33cedf371fca718aefcd7977340957bdfb4943",
+          "translatedText": "Um, yes, so that's fine. It will go well, I think."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ja-hesitant-flat-en.wav",
+          "sha256": "7f35df9a6a1976697ff5bb01b61082b2b24219aa5c31c166b8d9ddb00d09be5d",
+          "translatedText": "Um... yes, that is fine. I think it will go well."
+        }
+      },
+      "explanation": {
+        "researchSummary": "While the polite, reassuring wording stays intact in the cleaned transcript, removing the opening filler ('えっと、') and audible delivery cues shifts the text-only reading by 49% toward Warm Reassurance (72%). Keeping the raw audio—where pacing, pauses, and the hesitation cue are audible—brings the combined prediction back to Hesitant / Uncertain (79%, up from 67% audio-only), matching the intended delivery stance.",
+        "eli5Summary": "Reading just the cleaned-up words is like getting a tidy note that says, 'Yes, that works—I think it'll go well!' and assuming it sounds confident and warm. Hearing the actual voice recording is like catching a friend pause and start with 'Um...' before saying those exact same words, showing you the hesitant way the message was delivered."
+      }
+    },
+    {
+      "id": "ja-urgent",
+      "languageCode": "ja-JP",
+      "langTag": "ja",
+      "languageName": "Japanese",
+      "nativeLanguageName": "日本語",
+      "targetStance": "urgent_warning",
+      "targetStanceLabel": "Urgent Warning",
+      "voice": "Fenrir",
+      "highGapFocus": false,
+      "script": "待って！今はまだそれに触らないで、危ないから！",
+      "romanization": "Matte! Ima wa mada sore ni sawaranaide, abunai kara!",
+      "englishGloss": "Wait! Do not touch that right now, it is dangerous!",
+      "designNote": "Rapid onset and raised vocal tension signal immediate caution even before words are parsed.",
+      "audioUrl": "/assets/clips/ja-urgent.wav",
+      "durationSec": 2.44,
+      "sha256": "c11f7c815a11b7176353a0234f18fddfcbf064a5274ba17a9bb43b6a9aadc49e",
+      "transcription": {
+        "verbatimText": "待て。今はまだそれに触らないで。危ないから。",
+        "smartText": "待って、今はまだそれに触らないで。危ないから。",
+        "words": [
+          {
+            "word": "待",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "て。",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "今",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "は",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "ま",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "だ",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "そ",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "れ",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "に",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "触",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "ら",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "な",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "い",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "で。",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "危",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "な",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "い",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "か",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "ら。",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "待て。今はまだそれに触らないで。危ないから。",
+          "smartText": "待って、今はまだそれに触らないで。危ないから。",
+          "removedTokens": [
+            "待て。今はまだそれに触らないで。危ないから。"
+          ],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "待て。今はまだそれに触らないで。危ないから。",
+              "status": "stripped"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "urgent_warning",
+          "choiceLabel": "Urgent Warning",
+          "confidence": 0.958,
+          "probabilities": {
+            "hesitant_uncertain": 0.013,
+            "polite_refusal": 0.011,
+            "playful_skepticism": 0.007,
+            "urgent_warning": 0.958,
+            "warm_reassurance": 0.01
+          },
+          "tensionProb": 0.019,
+          "certaintyScore": 3.487382412038701,
+          "certaintyConfidence": 0.721
+        },
+        "audioOnly": {
+          "choice": "urgent_warning",
+          "choiceLabel": "Urgent Warning",
+          "confidence": 0.908,
+          "probabilities": {
+            "hesitant_uncertain": 0.03,
+            "polite_refusal": 0.021,
+            "playful_skepticism": 0.017,
+            "urgent_warning": 0.908,
+            "warm_reassurance": 0.025
+          },
+          "tensionProb": 0.089,
+          "certaintyScore": 3.1143197028265375,
+          "certaintyConfidence": 0.62
+        },
+        "combined": {
+          "choice": "urgent_warning",
+          "choiceLabel": "Urgent Warning",
+          "confidence": 0.92,
+          "probabilities": {
+            "hesitant_uncertain": 0.027,
+            "polite_refusal": 0.018,
+            "playful_skepticism": 0.015,
+            "urgent_warning": 0.92,
+            "warm_reassurance": 0.02
+          },
+          "tensionProb": 0.046,
+          "certaintyScore": 3.1922159058090256,
+          "certaintyConfidence": 0.633
+        },
+        "transcriptGap": 0.051,
+        "transcriptGapPct": 5,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ja-urgent-expressive-en.wav",
+          "sha256": "fc2625aad2eb18ca53240a256179275b5c0998f6103cd2c87ad4da124233b73a",
+          "translatedText": "Wait! Do not touch that right now, it is dangerous!"
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ja-urgent-flat-en.wav",
+          "sha256": "4528168c7b0610ca1affed12ed5c7089034f8ec021500bd6ecbb9c6bbeab887c",
+          "translatedText": "Wait! Do not touch that right now, it is dangerous!"
+        }
+      },
+      "explanation": {
+        "researchSummary": "The signal stayed steady as an Urgent Warning across all channels, shifting by just 5% between the cleaned text (96%), raw audio delivery (91%), and combined estimate (92%). Even though cleanup softened the abrupt command and pause (\"待て。\") into a gentler flow (\"待って、\"), the cautionary wording alone leaned slightly more decisive, while the audible vocal cues closely matched it and nudged the combined score down by only a few points.",
+        "eli5Summary": "It's like reading a big \"Don't touch—hot!\" warning sticker while also hearing someone call out to watch out from across the kitchen. Even after tidying up one tiny word and pause on the note, the written words and the sound of the voice still give you almost the exact same heads-up."
+      }
+    },
+    {
+      "id": "ko-refusal",
+      "languageCode": "ko-KR",
+      "langTag": "ko",
+      "languageName": "Korean",
+      "nativeLanguageName": "한국어",
+      "targetStance": "polite_refusal",
+      "targetStanceLabel": "Polite Refusal",
+      "voice": "Aoede",
+      "highGapFocus": true,
+      "script": "어… 정말 좋은 생각이에요. 다음에 같이 꼭 해요.",
+      "romanization": "Eo... jeongmal joeun saenggagieyo. Daeume gachi kkok haeyo.",
+      "englishGloss": "Oh... that is a really great idea. Let us definitely do it together next time.",
+      "designNote": "Literally glowing words (\"great idea, definitely next time\") mask a tactful refusal carried entirely by pacing and falling energy.",
+      "audioUrl": "/assets/clips/ko-refusal.wav",
+      "durationSec": 6.12,
+      "sha256": "c6df12a3fed0de7ae76401a6d3226caf6c984b85902767d7bd49bba730b0571f",
+      "transcription": {
+        "verbatimText": "어, 정말 좋은 생각이에요. 다음에 같이 꼭 해요.",
+        "smartText": "정말 좋은 생각이에요. 다음에 같이 꼭 해요.",
+        "words": [
+          {
+            "word": "어,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "정말",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "좋은",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "생각이에요.",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "다음에",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "같이",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "꼭",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "해요.",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "어, 정말 좋은 생각이에요. 다음에 같이 꼭 해요.",
+          "smartText": "정말 좋은 생각이에요. 다음에 같이 꼭 해요.",
+          "removedTokens": [
+            "어,"
+          ],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "어,",
+              "status": "stripped"
+            },
+            {
+              "token": "정말",
+              "status": "kept"
+            },
+            {
+              "token": "좋은",
+              "status": "kept"
+            },
+            {
+              "token": "생각이에요.",
+              "status": "kept"
+            },
+            {
+              "token": "다음에",
+              "status": "kept"
+            },
+            {
+              "token": "같이",
+              "status": "kept"
+            },
+            {
+              "token": "꼭",
+              "status": "kept"
+            },
+            {
+              "token": "해요.",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.784,
+          "probabilities": {
+            "hesitant_uncertain": 0.069,
+            "polite_refusal": 0.088,
+            "playful_skepticism": 0.046,
+            "urgent_warning": 0.012,
+            "warm_reassurance": 0.784
+          },
+          "tensionProb": 0.257,
+          "certaintyScore": 3.3271774690480314,
+          "certaintyConfidence": 0.717
+        },
+        "audioOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.351,
+          "probabilities": {
+            "hesitant_uncertain": 0.312,
+            "polite_refusal": 0.119,
+            "playful_skepticism": 0.195,
+            "urgent_warning": 0.023,
+            "warm_reassurance": 0.351
+          },
+          "tensionProb": 0.422,
+          "certaintyScore": 2.1631596457604676,
+          "certaintyConfidence": 0.514
+        },
+        "combined": {
+          "choice": "hesitant_uncertain",
+          "choiceLabel": "Hesitant / Uncertain",
+          "confidence": 0.431,
+          "probabilities": {
+            "hesitant_uncertain": 0.431,
+            "polite_refusal": 0.118,
+            "playful_skepticism": 0.143,
+            "urgent_warning": 0.02,
+            "warm_reassurance": 0.288
+          },
+          "tensionProb": 0.454,
+          "certaintyScore": 1.9543569656633748,
+          "certaintyConfidence": 0.513
+        },
+        "transcriptGap": 0.434,
+        "transcriptGapPct": 43,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ko-refusal-expressive-en.wav",
+          "sha256": "7f6e73e01a91e7bd0ff369e7bd31969d188b067dcc12b3e1b6cd97a5d7011d8e",
+          "translatedText": "Uh, that's a really good idea. Next time, we definitely have to do it together."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ko-refusal-flat-en.wav",
+          "sha256": "6fb41ec5b20c2468a89e748b89650539262c11d6f50775a2297a18ee9d8dd51d",
+          "translatedText": "Oh... that is a really great idea. Let us definitely do it together next time."
+        }
+      },
+      "explanation": {
+        "researchSummary": "While both single channels keep Warm Reassurance as the top guess, the cleaned transcript favors it far more strongly (78%) than raw audio alone (35%) because stripping the opening filler '어,' and its pause leaves purely agreeable wording. Combining audible vocal delivery cues with the text shifts the prediction distribution by 43% to Hesitant / Uncertain (43%), capturing a hint of the intended polite refusal instead of taking the words at face value.",
+        "eli5Summary": "It is like reading a cheerful text message that says, 'Let's definitely play next time!' versus hearing someone pause and start with 'uh...' before saying those same words. On paper the words sound super excited, but hearing that little hesitation gives a clue that they might just be saying 'no thanks' in a really gentle way."
+      }
+    },
+    {
+      "id": "ko-reassurance",
+      "languageCode": "ko-KR",
+      "langTag": "ko",
+      "languageName": "Korean",
+      "nativeLanguageName": "한국어",
+      "targetStance": "warm_reassurance",
+      "targetStanceLabel": "Warm Reassurance",
+      "voice": "Puck",
+      "highGapFocus": false,
+      "script": "괜찮아요, 천천히 하셔도 돼요. 우리가 같이 차근차근 해결하면 돼요.",
+      "romanization": "Gwaenchanayo, cheoncheonhi hasyeodo dwaeyo. Uriga gachi chageunchageun haegyeolhamyeon dwaeyo.",
+      "englishGloss": "It is okay, you can take your time. We can work through it step by step together.",
+      "designNote": "Slow, even cadence and soft vocal contour communicate safety and calm across languages.",
+      "audioUrl": "/assets/clips/ko-reassurance.wav",
+      "durationSec": 6.57,
+      "sha256": "03dbfdd2d19565c03d14529169db07b9d741bfbed37a76909df5ab3b7250bcc3",
+      "transcription": {
+        "verbatimText": "괜찮아요. 천천히 하셔도 돼요. 우리가 같이 차근차근 해결하면 돼요.",
+        "smartText": "괜찮아요. 천천히 하셔도 돼요. 우리가 같이 차근차근 해결하면 돼요.",
+        "words": [
+          {
+            "word": "괜찮아요.",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "천천히",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "하셔도",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "돼요.",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "우리가",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "같이",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "차근차근",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "해결하면",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "돼요.",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "괜찮아요. 천천히 하셔도 돼요. 우리가 같이 차근차근 해결하면 돼요.",
+          "smartText": "괜찮아요. 천천히 하셔도 돼요. 우리가 같이 차근차근 해결하면 돼요.",
+          "removedTokens": [],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "괜찮아요.",
+              "status": "kept"
+            },
+            {
+              "token": "천천히",
+              "status": "kept"
+            },
+            {
+              "token": "하셔도",
+              "status": "kept"
+            },
+            {
+              "token": "돼요.",
+              "status": "kept"
+            },
+            {
+              "token": "우리가",
+              "status": "kept"
+            },
+            {
+              "token": "같이",
+              "status": "kept"
+            },
+            {
+              "token": "차근차근",
+              "status": "kept"
+            },
+            {
+              "token": "해결하면",
+              "status": "kept"
+            },
+            {
+              "token": "돼요.",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.97,
+          "probabilities": {
+            "hesitant_uncertain": 0.011,
+            "polite_refusal": 0.006,
+            "playful_skepticism": 0.007,
+            "urgent_warning": 0.005,
+            "warm_reassurance": 0.97
+          },
+          "tensionProb": 0.052,
+          "certaintyScore": 2.8818607470090973,
+          "certaintyConfidence": 0.753
+        },
+        "audioOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.939,
+          "probabilities": {
+            "hesitant_uncertain": 0.024,
+            "polite_refusal": 0.013,
+            "playful_skepticism": 0.014,
+            "urgent_warning": 0.011,
+            "warm_reassurance": 0.939
+          },
+          "tensionProb": 0.082,
+          "certaintyScore": 2.5932158590208134,
+          "certaintyConfidence": 0.601
+        },
+        "combined": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.95,
+          "probabilities": {
+            "hesitant_uncertain": 0.02,
+            "polite_refusal": 0.01,
+            "playful_skepticism": 0.01,
+            "urgent_warning": 0.009,
+            "warm_reassurance": 0.95
+          },
+          "tensionProb": 0.053,
+          "certaintyScore": 2.7666169594994647,
+          "certaintyConfidence": 0.647
+        },
+        "transcriptGap": 0.032,
+        "transcriptGapPct": 3,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ko-reassurance-expressive-en.wav",
+          "sha256": "add9da2b0d1b99e4e3542f9005440dcff5361c2faaf5e5dfcb37b91ab64c80ee",
+          "translatedText": "It's okay. You can take your time. We'll solve it together, step"
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/ko-reassurance-flat-en.wav",
+          "sha256": "0586887826217c47e2e192f8e0287656e212d4c02b707c293a64a63eb9ce1934",
+          "translatedText": "It is okay, you can take your time. We can work through it step by step together."
+        }
+      },
+      "explanation": {
+        "researchSummary": "Both the cleaned text and raw vocal delivery stayed firmly aligned on Warm Reassurance—scoring 97% from text alone, 94% from audio alone, and 95% combined—resulting in just a 3% distribution shift. Because the verbatim and cleaned transcripts are identical and structured into short, supportive Korean phrases, the audible delivery cues reinforce the wording cleanly without introducing contrasting pacing or pause signals.",
+        "eli5Summary": "It's like reading a comforting note from a friend and then hearing them say those same words out loud—both sound just as calm and supportive. Here, the wording and the voice cues match so closely that they tell almost the exact same story."
+      }
+    },
+    {
+      "id": "hi-skepticism",
+      "languageCode": "hi-IN",
+      "langTag": "hi",
+      "languageName": "Hindi",
+      "nativeLanguageName": "हिन्दी",
+      "targetStance": "playful_skepticism",
+      "targetStanceLabel": "Playful Skepticism",
+      "voice": "Leda",
+      "highGapFocus": true,
+      "script": "अरे वाह, यह तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
+      "romanization": "Are waah, yah to ekdam sahi tareeke se ho gaya. Bahut badhiya kaam kiya hai.",
+      "englishGloss": "Oh wow, this turned out in the exact right way. Very good work.",
+      "designNote": "Screened free of English loanwords (\"plan\" removed): literal words read as warm praise, while dry drawled prosody flips the meaning to playful skepticism.",
+      "audioUrl": "/assets/clips/hi-skepticism.wav",
+      "durationSec": 5.26,
+      "sha256": "c20e6c0a4dbae03e3ca2d130c1640ffde6478e62ee767e8224907c390ff7d9cf",
+      "transcription": {
+        "verbatimText": "अरे वाह, यह तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
+        "smartText": "अरे वाह, ये तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
+        "words": [
+          {
+            "word": "अरे",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "वाह,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "यह",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "तो",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "एकदम",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "सही",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "तरीके",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "से",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "हो",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "गया।",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "बहुत",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "बढ़िया",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "काम",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "किया",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "है।",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "अरे वाह, यह तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
+          "smartText": "अरे वाह, ये तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
+          "removedTokens": [
+            "यह",
+            "बढ़िया"
+          ],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "अरे",
+              "status": "kept"
+            },
+            {
+              "token": "वाह,",
+              "status": "kept"
+            },
+            {
+              "token": "यह",
+              "status": "stripped"
+            },
+            {
+              "token": "तो",
+              "status": "kept"
+            },
+            {
+              "token": "एकदम",
+              "status": "kept"
+            },
+            {
+              "token": "सही",
+              "status": "kept"
+            },
+            {
+              "token": "तरीके",
+              "status": "kept"
+            },
+            {
+              "token": "से",
+              "status": "kept"
+            },
+            {
+              "token": "हो",
+              "status": "kept"
+            },
+            {
+              "token": "गया।",
+              "status": "kept"
+            },
+            {
+              "token": "बहुत",
+              "status": "kept"
+            },
+            {
+              "token": "बढ़िया",
+              "status": "stripped"
+            },
+            {
+              "token": "काम",
+              "status": "kept"
+            },
+            {
+              "token": "किया",
+              "status": "kept"
+            },
+            {
+              "token": "है।",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.785,
+          "probabilities": {
+            "hesitant_uncertain": 0.036,
+            "polite_refusal": 0.014,
+            "playful_skepticism": 0.146,
+            "urgent_warning": 0.018,
+            "warm_reassurance": 0.785
+          },
+          "tensionProb": 0.094,
+          "certaintyScore": 3.424290346281442,
+          "certaintyConfidence": 0.722
+        },
+        "audioOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.701,
+          "probabilities": {
+            "hesitant_uncertain": 0.06,
+            "polite_refusal": 0.026,
+            "playful_skepticism": 0.181,
+            "urgent_warning": 0.032,
+            "warm_reassurance": 0.701
+          },
+          "tensionProb": 0.144,
+          "certaintyScore": 3.179268322328215,
+          "certaintyConfidence": 0.676
+        },
+        "combined": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.625,
+          "probabilities": {
+            "hesitant_uncertain": 0.053,
+            "polite_refusal": 0.019,
+            "playful_skepticism": 0.278,
+            "urgent_warning": 0.025,
+            "warm_reassurance": 0.625
+          },
+          "tensionProb": 0.13,
+          "certaintyScore": 3.1871419006325006,
+          "certaintyConfidence": 0.681
+        },
+        "transcriptGap": 0.085,
+        "transcriptGapPct": 9,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/hi-skepticism-expressive-en.wav",
+          "sha256": "51110a16a8ef0420a6f40cb084be4bb9f299de0f0b46ab7c702a7d421d34db89",
+          "translatedText": "It's coming. This is the perfect way it happened, a great job done."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/hi-skepticism-flat-en.wav",
+          "sha256": "c7e47d2dd2123029c1ad28040242e36c59d35c66dbe57eddabbda4b0bacfc30a",
+          "translatedText": "Oh wow, this turned out in the exact right way. Very good work."
+        }
+      },
+      "explanation": {
+        "researchSummary": "The clean Hindi transcript and the raw vocal delivery both independently registered as warm reassurance, showing strong alignment between the spoken words and the acoustic cues. The modest 9% Transcript Gap Score indicates that minor conversational smoothing in the smart transcript barely shifted the overall delivery profile, which was originally intended as playful skepticism.",
+        "eli5Summary": "It's like baking a cake where the recipe words and the way you excitedly shout 'Yay!' while mixing it match up completely. Everyone could tell it was meant to be sweet and encouraging, even if the maker was originally trying to be playfully teasing."
+      }
+    },
+    {
+      "id": "hi-urgent",
+      "languageCode": "hi-IN",
+      "langTag": "hi",
+      "languageName": "Hindi",
+      "nativeLanguageName": "हिन्दी",
+      "targetStance": "urgent_warning",
+      "targetStanceLabel": "Urgent Warning",
+      "voice": "Orus",
+      "highGapFocus": false,
+      "script": "रुको, अभी आगे मत बढ़ो! पहले नीचे देखो, वहां रास्ता बंद है!",
+      "romanization": "Ruko, abhi aage mat badho! Pehle neeche dekho, wahaan raasta band hai!",
+      "englishGloss": "Stop, do not step forward yet! Look down first, the path is blocked there!",
+      "designNote": "High vocal activation and crisp rhythmic breaks signal urgency immediately.",
+      "audioUrl": "/assets/clips/hi-urgent.wav",
+      "durationSec": 4.24,
+      "sha256": "89d534cd32ab07c0348b648c242fa00208736f754f1f76503fb984dd2252a365",
+      "transcription": {
+        "verbatimText": "रुको, अभी आगे मत बढ़ो। पहले नीचे देखो, वहां रास्ता बंद है।",
+        "smartText": "रुको, अभी आगे मत बढ़ो. पहले नीचे देखो, वहां रास्ता बंद है.",
+        "words": [
+          {
+            "word": "रुको,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "अभी",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "आगे",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "मत",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "बढ़ो।",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "पहले",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "नीचे",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "देखो,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "वहां",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "रास्ता",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "बंद",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "है।",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "रुको, अभी आगे मत बढ़ो। पहले नीचे देखो, वहां रास्ता बंद है।",
+          "smartText": "रुको, अभी आगे मत बढ़ो. पहले नीचे देखो, वहां रास्ता बंद है.",
+          "removedTokens": [],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "रुको,",
+              "status": "kept"
+            },
+            {
+              "token": "अभी",
+              "status": "kept"
+            },
+            {
+              "token": "आगे",
+              "status": "kept"
+            },
+            {
+              "token": "मत",
+              "status": "kept"
+            },
+            {
+              "token": "बढ़ो।",
+              "status": "kept"
+            },
+            {
+              "token": "पहले",
+              "status": "kept"
+            },
+            {
+              "token": "नीचे",
+              "status": "kept"
+            },
+            {
+              "token": "देखो,",
+              "status": "kept"
+            },
+            {
+              "token": "वहां",
+              "status": "kept"
+            },
+            {
+              "token": "रास्ता",
+              "status": "kept"
+            },
+            {
+              "token": "बंद",
+              "status": "kept"
+            },
+            {
+              "token": "है।",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "urgent_warning",
+          "choiceLabel": "Urgent Warning",
+          "confidence": 0.957,
+          "probabilities": {
+            "hesitant_uncertain": 0.014,
+            "polite_refusal": 0.009,
+            "playful_skepticism": 0.009,
+            "urgent_warning": 0.957,
+            "warm_reassurance": 0.011
+          },
+          "tensionProb": 0.024,
+          "certaintyScore": 3.4934248973756583,
+          "certaintyConfidence": 0.719
+        },
+        "audioOnly": {
+          "choice": "urgent_warning",
+          "choiceLabel": "Urgent Warning",
+          "confidence": 0.925,
+          "probabilities": {
+            "hesitant_uncertain": 0.025,
+            "polite_refusal": 0.016,
+            "playful_skepticism": 0.015,
+            "urgent_warning": 0.925,
+            "warm_reassurance": 0.019
+          },
+          "tensionProb": 0.081,
+          "certaintyScore": 3.229996269883747,
+          "certaintyConfidence": 0.641
+        },
+        "combined": {
+          "choice": "urgent_warning",
+          "choiceLabel": "Urgent Warning",
+          "confidence": 0.921,
+          "probabilities": {
+            "hesitant_uncertain": 0.028,
+            "polite_refusal": 0.015,
+            "playful_skepticism": 0.014,
+            "urgent_warning": 0.921,
+            "warm_reassurance": 0.022
+          },
+          "tensionProb": 0.046,
+          "certaintyScore": 3.3193372576685354,
+          "certaintyConfidence": 0.667
+        },
+        "transcriptGap": 0.032,
+        "transcriptGapPct": 3,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/hi-urgent-expressive-en.wav",
+          "sha256": "ba7814ff4858d6165d8352ca8997631375b579809503edfe93a6a61bd8c6ca75",
+          "translatedText": "Wait, don't go any further yet. Look down first, the path is blocked there."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/hi-urgent-flat-en.wav",
+          "sha256": "5c90f754cdc972c4fffd2fe89e333a258cab9f9a781b34a1ab365942efdebdb8",
+          "translatedText": "Stop, don't move forward right now. First look down, the path is closed there."
+        }
+      },
+      "explanation": {
+        "researchSummary": "Both the cleaned Hindi wording and the raw vocal delivery strongly signaled an urgent warning, leaving just a tiny 3% shift between them (96% text-only, 93% audio-only, and 92% combined). Because the direct wording stayed completely intact—with only punctuation adjusted—the audible delivery cues like pacing and pauses closely reinforced the text, only slightly softening the model's certainty without altering the takeaway.",
+        "eli5Summary": "Think of this like reading a bright red stop sign while someone also calls out to help you pause—both give you the exact same heads-up. The written words and the way they sound match so closely that listening to both together barely changes the message at all."
+      }
+    },
+    {
+      "id": "es-hesitant",
+      "languageCode": "es-MX",
+      "langTag": "es",
+      "languageName": "Spanish",
+      "nativeLanguageName": "Español",
+      "targetStance": "hesitant_uncertain",
+      "targetStanceLabel": "Hesitant / Uncertain",
+      "voice": "Zephyr",
+      "highGapFocus": true,
+      "script": "Eh… sí, claro, seguro que así funciona perfecto.",
+      "romanization": null,
+      "englishGloss": "Uh... yeah, sure, surely it will work perfectly like that.",
+      "designNote": "Cleaned transcripts drop \"Eh…\" and pauses, leaving \"sí, claro, seguro que así funciona perfecto\" sounding confident.",
+      "audioUrl": "/assets/clips/es-hesitant.wav",
+      "durationSec": 5.55,
+      "sha256": "ceaf443dd601607339ee0d32d9b90a7688658d70f2e28da313288911972a3dfc",
+      "transcription": {
+        "verbatimText": "Sí, claro, seguro que así funciona perfecto.",
+        "smartText": "Sí, claro. Seguro que así funciona perfecto.",
+        "words": [
+          {
+            "word": "Sí,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "claro,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "seguro",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "que",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "así",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "funciona",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "perfecto.",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "Sí, claro, seguro que así funciona perfecto.",
+          "smartText": "Sí, claro. Seguro que así funciona perfecto.",
+          "removedTokens": [],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "Sí,",
+              "status": "kept"
+            },
+            {
+              "token": "claro,",
+              "status": "kept"
+            },
+            {
+              "token": "seguro",
+              "status": "kept"
+            },
+            {
+              "token": "que",
+              "status": "kept"
+            },
+            {
+              "token": "así",
+              "status": "kept"
+            },
+            {
+              "token": "funciona",
+              "status": "kept"
+            },
+            {
+              "token": "perfecto.",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.761,
+          "probabilities": {
+            "hesitant_uncertain": 0.106,
+            "polite_refusal": 0.024,
+            "playful_skepticism": 0.761,
+            "urgent_warning": 0.014,
+            "warm_reassurance": 0.095
+          },
+          "tensionProb": 0.631,
+          "certaintyScore": 2.431567845546179,
+          "certaintyConfidence": 0.477
+        },
+        "audioOnly": {
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.708,
+          "probabilities": {
+            "hesitant_uncertain": 0.212,
+            "polite_refusal": 0.036,
+            "playful_skepticism": 0.708,
+            "urgent_warning": 0.016,
+            "warm_reassurance": 0.029
+          },
+          "tensionProb": 0.907,
+          "certaintyScore": 1.0193484759880753,
+          "certaintyConfidence": 0.598
+        },
+        "combined": {
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.811,
+          "probabilities": {
+            "hesitant_uncertain": 0.131,
+            "polite_refusal": 0.026,
+            "playful_skepticism": 0.811,
+            "urgent_warning": 0.012,
+            "warm_reassurance": 0.02
+          },
+          "tensionProb": 0.936,
+          "certaintyScore": 1.1561101260907096,
+          "certaintyConfidence": 0.541
+        },
+        "transcriptGap": 0.12,
+        "transcriptGapPct": 12,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/es-hesitant-expressive-en.wav",
+          "sha256": "cb9bb956faa11ef220c375de0bad1c3bb864ecd414a607a53349b6a898e770c2",
+          "translatedText": "Yes, of course, I'm sure that's how it works perfectly."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/es-hesitant-flat-en.wav",
+          "sha256": "46c992507e6b112d13a84382e2f60b6366a4eb78464c67378e1dd91a6a336965",
+          "translatedText": "Yes, of course. I'm sure it works perfectly like that."
+        }
+      },
+      "explanation": {
+        "researchSummary": "Both the cleaned text and the raw vocal delivery pointed to Playful Skepticism—rising to 81% when combined—even though the intended stance was Hesitant / Uncertain. A 12% shift still emerged between channels: the sharper break added in the cleaned transcript (\"Sí, claro.\") leaned slightly harder into skeptical wording cues (76%), while the raw audio's more continuous pacing (71%) left a bit more room for other audible interpretations.",
+        "eli5Summary": "It is a bit like getting a note and a voicemail that both sound cheeky, even though your friend actually meant to sound unsure. On their own, the tidied-up words and the spoken pacing each gave the computer a similar clue, and putting them together acted like two matching puzzle pieces that made it even more confident in the same guess."
+      }
+    },
+    {
+      "id": "es-reassurance",
+      "languageCode": "es-MX",
+      "langTag": "es",
+      "languageName": "Spanish",
+      "nativeLanguageName": "Español",
+      "targetStance": "warm_reassurance",
+      "targetStanceLabel": "Warm Reassurance",
+      "voice": "Sulafat",
+      "highGapFocus": false,
+      "script": "Tranquilo, no hay ninguna prisa. Tómate tu tiempo, lo vamos a resolver juntos.",
+      "romanization": null,
+      "englishGloss": "Easy, there is no rush at all. Take your time, we are going to figure this out together.",
+      "designNote": "Unhurried tempo and warm pitch contour signal steady support.",
+      "audioUrl": "/assets/clips/es-reassurance.wav",
+      "durationSec": 6.19,
+      "sha256": "aaa3f7121c2ed593dd4db85d8acf07bef9605e82b8257f6a82f2324fac758c75",
+      "transcription": {
+        "verbatimText": "Tranquilo, no hay ninguna prisa. Tómate tu tiempo, lo vamos a resolver juntos.",
+        "smartText": "Tranquilo, no hay ninguna prisa. Tómate tu tiempo, lo vamos a resolver juntos.",
+        "words": [
+          {
+            "word": "Tranquilo,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "no",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "hay",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "ninguna",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "prisa.",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "Tómate",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "tu",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "tiempo,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "lo",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "vamos",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "a",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "resolver",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "juntos.",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "Tranquilo, no hay ninguna prisa. Tómate tu tiempo, lo vamos a resolver juntos.",
+          "smartText": "Tranquilo, no hay ninguna prisa. Tómate tu tiempo, lo vamos a resolver juntos.",
+          "removedTokens": [],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "Tranquilo,",
+              "status": "kept"
+            },
+            {
+              "token": "no",
+              "status": "kept"
+            },
+            {
+              "token": "hay",
+              "status": "kept"
+            },
+            {
+              "token": "ninguna",
+              "status": "kept"
+            },
+            {
+              "token": "prisa.",
+              "status": "kept"
+            },
+            {
+              "token": "Tómate",
+              "status": "kept"
+            },
+            {
+              "token": "tu",
+              "status": "kept"
+            },
+            {
+              "token": "tiempo,",
+              "status": "kept"
+            },
+            {
+              "token": "lo",
+              "status": "kept"
+            },
+            {
+              "token": "vamos",
+              "status": "kept"
+            },
+            {
+              "token": "a",
+              "status": "kept"
+            },
+            {
+              "token": "resolver",
+              "status": "kept"
+            },
+            {
+              "token": "juntos.",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.969,
+          "probabilities": {
+            "hesitant_uncertain": 0.009,
+            "polite_refusal": 0.007,
+            "playful_skepticism": 0.009,
+            "urgent_warning": 0.006,
+            "warm_reassurance": 0.969
+          },
+          "tensionProb": 0.055,
+          "certaintyScore": 3.1172373664240594,
+          "certaintyConfidence": 0.771
+        },
+        "audioOnly": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.933,
+          "probabilities": {
+            "hesitant_uncertain": 0.024,
+            "polite_refusal": 0.015,
+            "playful_skepticism": 0.015,
+            "urgent_warning": 0.013,
+            "warm_reassurance": 0.933
+          },
+          "tensionProb": 0.109,
+          "certaintyScore": 2.923527384210845,
+          "certaintyConfidence": 0.666
+        },
+        "combined": {
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.937,
+          "probabilities": {
+            "hesitant_uncertain": 0.022,
+            "polite_refusal": 0.014,
+            "playful_skepticism": 0.014,
+            "urgent_warning": 0.013,
+            "warm_reassurance": 0.937
+          },
+          "tensionProb": 0.076,
+          "certaintyScore": 2.975126086026795,
+          "certaintyConfidence": 0.699
+        },
+        "transcriptGap": 0.036,
+        "transcriptGapPct": 4,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/es-reassurance-expressive-en.wav",
+          "sha256": "03ebf32144a0095c4a68885e7449e90c041c95b4aedca5747c512ea5d9ac57f6",
+          "translatedText": "Easy, there is no rush at all. Take your time, we are going to figure this out together."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/es-reassurance-flat-en.wav",
+          "sha256": "abf7d2b025ba1e1f34ad954a801c96c3bec8abffd787e00f9adfc583ed999cc4",
+          "translatedText": "Easy, there is no rush at all. Take your time, we are going to figure this out together."
+        }
+      },
+      "explanation": {
+        "researchSummary": "Both the cleaned text and the raw vocal delivery independently projected strong warmth and reassurance, with virtually no distributional shift between modalities. The audible pacing, measured pauses, and gentle wording aligned perfectly to reinforce a supportive, collaborative stance.",
+        "eli5Summary": "It's like getting a hug both from reading a sweet note and from hearing a gentle, cozy voice say it out loud. Both parts of the message match up completely to make you feel safe and not rushed at all!"
+      }
+    },
+    {
+      "id": "fr-skepticism",
+      "languageCode": "fr-FR",
+      "langTag": "fr",
+      "languageName": "French",
+      "nativeLanguageName": "Français",
+      "targetStance": "playful_skepticism",
+      "targetStanceLabel": "Playful Skepticism",
+      "voice": "Erinome",
+      "highGapFocus": true,
+      "script": "Ah oui, formidable, vraiment un succès total, quelle brillante idée.",
+      "romanization": null,
+      "englishGloss": "Oh yes, wonderful, truly a total success, what a brilliant idea.",
+      "designNote": "Glowing literal words (\"formidable\", \"succès total\", \"brillante idée\") fool text-only scoring while tone gives it away.",
+      "audioUrl": "/assets/clips/fr-skepticism.wav",
+      "durationSec": 7.01,
+      "sha256": "356460fc19a92c2e0f72382c4a67c42ea0d45233a649e974e913b80f2d12d41e",
+      "transcription": {
+        "verbatimText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
+        "smartText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
+        "words": [
+          {
+            "word": "Ah",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "oui,",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "formidable.",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "Vraiment",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "un",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "succès",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "total.",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "Quelle",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "brillante",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "idée.",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
+          "smartText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
+          "removedTokens": [],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "Ah",
+              "status": "kept"
+            },
+            {
+              "token": "oui,",
+              "status": "kept"
+            },
+            {
+              "token": "formidable.",
+              "status": "kept"
+            },
+            {
+              "token": "Vraiment",
+              "status": "kept"
+            },
+            {
+              "token": "un",
+              "status": "kept"
+            },
+            {
+              "token": "succès",
+              "status": "kept"
+            },
+            {
+              "token": "total.",
+              "status": "kept"
+            },
+            {
+              "token": "Quelle",
+              "status": "kept"
+            },
+            {
+              "token": "brillante",
+              "status": "kept"
+            },
+            {
+              "token": "idée.",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.896,
+          "probabilities": {
+            "hesitant_uncertain": 0.041,
+            "polite_refusal": 0.016,
+            "playful_skepticism": 0.896,
+            "urgent_warning": 0.014,
+            "warm_reassurance": 0.033
+          },
+          "tensionProb": 0.795,
+          "certaintyScore": 2.776320685053694,
+          "certaintyConfidence": 0.541
+        },
+        "audioOnly": {
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.914,
+          "probabilities": {
+            "hesitant_uncertain": 0.039,
+            "polite_refusal": 0.016,
+            "playful_skepticism": 0.914,
+            "urgent_warning": 0.013,
+            "warm_reassurance": 0.018
+          },
+          "tensionProb": 0.949,
+          "certaintyScore": 2.7064698179667803,
+          "certaintyConfidence": 0.491
+        },
+        "combined": {
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.932,
+          "probabilities": {
+            "hesitant_uncertain": 0.032,
+            "polite_refusal": 0.011,
+            "playful_skepticism": 0.932,
+            "urgent_warning": 0.01,
+            "warm_reassurance": 0.015
+          },
+          "tensionProb": 0.956,
+          "certaintyScore": 2.5528792502236874,
+          "certaintyConfidence": 0.446
+        },
+        "transcriptGap": 0.018,
+        "transcriptGapPct": 2,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/fr-skepticism-expressive-en.wav",
+          "sha256": "cae0001081c8418430ae54ec86002684218526dc720b31bff74d7b821dc6d3d0",
+          "translatedText": "Oh yes, fantastic. Truly a total success. What a brilliant idea."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/fr-skepticism-flat-en.wav",
+          "sha256": "2e9e5af92b29db5b2d6b925fc9ddcc1f452efe0fc74af35f45eda2468c79fe86",
+          "translatedText": "Ah yes, wonderful. Truly a total success. What a brilliant idea."
+        }
+      },
+      "explanation": {
+        "researchSummary": "Both the written French wording and the raw vocal delivery strongly convey playful skepticism at identical 90–91% confidence levels. The minimal 2% transcript gap score indicates that the sarcastic phrasing and the spoken vocal cues align seamlessly to deliver the intended stance.",
+        "eli5Summary": "It's like someone saying \"Oh, brilliant!\" with a giant wink—both the words they chose and the cheeky tone of their voice make it super obvious they are teasing, right from the very first second."
+      }
+    },
+    {
+      "id": "fr-refusal",
+      "languageCode": "fr-FR",
+      "langTag": "fr",
+      "languageName": "French",
+      "nativeLanguageName": "Français",
+      "targetStance": "polite_refusal",
+      "targetStanceLabel": "Polite Refusal",
+      "voice": "Despina",
+      "highGapFocus": false,
+      "script": "C’est vraiment gentil de proposer… mais là, honnêtement, ça va être un peu compliqué.",
+      "romanization": null,
+      "englishGloss": "That is really kind to offer... but right now, honestly, it is going to be a bit complicated.",
+      "designNote": "Polite framing opens warmly, then pacing and pitch drop signal a tactful no.",
+      "audioUrl": "/assets/clips/fr-refusal.wav",
+      "durationSec": 6.54,
+      "sha256": "9b93bcbb16a372c18916959b5e09a263e9a5ed3c83cc8a2f72a330f99cb8d441",
+      "transcription": {
+        "verbatimText": "C'est vraiment gentil de proposer mais là honnêtement ça va être un peu compliqué.",
+        "smartText": "C'est vraiment gentil de proposer, mais là, honnêtement, ça va être un peu compliqué.",
+        "words": [
+          {
+            "word": "C'est",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "vraiment",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "gentil",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "de",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "proposer",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "mais",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "là",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "honnêtement",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "ça",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "va",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "être",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "un",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "peu",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "compliqué.",
+            "startSec": 0,
+            "endSec": 0
+          }
+        ],
+        "diff": {
+          "verbatimText": "C'est vraiment gentil de proposer mais là honnêtement ça va être un peu compliqué.",
+          "smartText": "C'est vraiment gentil de proposer, mais là, honnêtement, ça va être un peu compliqué.",
+          "removedTokens": [],
+          "pauseMarkers": 0,
+          "annotatedVerbatim": [
+            {
+              "token": "C'est",
+              "status": "kept"
+            },
+            {
+              "token": "vraiment",
+              "status": "kept"
+            },
+            {
+              "token": "gentil",
+              "status": "kept"
+            },
+            {
+              "token": "de",
+              "status": "kept"
+            },
+            {
+              "token": "proposer",
+              "status": "kept"
+            },
+            {
+              "token": "mais",
+              "status": "kept"
+            },
+            {
+              "token": "là",
+              "status": "kept"
+            },
+            {
+              "token": "honnêtement",
+              "status": "kept"
+            },
+            {
+              "token": "ça",
+              "status": "kept"
+            },
+            {
+              "token": "va",
+              "status": "kept"
+            },
+            {
+              "token": "être",
+              "status": "kept"
+            },
+            {
+              "token": "un",
+              "status": "kept"
+            },
+            {
+              "token": "peu",
+              "status": "kept"
+            },
+            {
+              "token": "compliqué.",
+              "status": "kept"
+            }
+          ]
+        }
+      },
+      "ablation": {
+        "textOnly": {
+          "choice": "polite_refusal",
+          "choiceLabel": "Polite Refusal",
+          "confidence": 0.911,
+          "probabilities": {
+            "hesitant_uncertain": 0.065,
+            "polite_refusal": 0.911,
+            "playful_skepticism": 0.009,
+            "urgent_warning": 0.004,
+            "warm_reassurance": 0.011
+          },
+          "tensionProb": 0.893,
+          "certaintyScore": 1.693401055976533,
+          "certaintyConfidence": 0.648
+        },
+        "audioOnly": {
+          "choice": "polite_refusal",
+          "choiceLabel": "Polite Refusal",
+          "confidence": 0.754,
+          "probabilities": {
+            "hesitant_uncertain": 0.186,
+            "polite_refusal": 0.754,
+            "playful_skepticism": 0.024,
+            "urgent_warning": 0.013,
+            "warm_reassurance": 0.023
+          },
+          "tensionProb": 0.817,
+          "certaintyScore": 1.2130362475530578,
+          "certaintyConfidence": 0.639
+        },
+        "combined": {
+          "choice": "polite_refusal",
+          "choiceLabel": "Polite Refusal",
+          "confidence": 0.789,
+          "probabilities": {
+            "hesitant_uncertain": 0.169,
+            "polite_refusal": 0.789,
+            "playful_skepticism": 0.017,
+            "urgent_warning": 0.009,
+            "warm_reassurance": 0.016
+          },
+          "tensionProb": 0.863,
+          "certaintyScore": 1.4225876222940745,
+          "certaintyConfidence": 0.592
+        },
+        "transcriptGap": 0.157,
+        "transcriptGapPct": 16,
+        "decisionFlipped": false
+      },
+      "translations": {
+        "expressive": {
+          "ok": true,
+          "audioUrl": "/assets/clips/fr-refusal-expressive-en.wav",
+          "sha256": "a7f6cb14c8091df5ea88c8de794481ed57dc0be49c4256fd6e28251cc50670dd",
+          "translatedText": "That's really kind of you to offer, but honestly, that's going to be a bit complicated."
+        },
+        "flat": {
+          "ok": true,
+          "audioUrl": "/assets/clips/fr-refusal-flat-en.wav",
+          "sha256": "389b43ec776e1dd63a29c2bc3bca5932eb2d3f91367b21293d1aa71814609c96",
+          "translatedText": "It's really nice to offer, but right now, honestly, it's going to be a bit complicated."
+        }
+      },
+      "explanation": {
+        "researchSummary": "Both the text and the audible vocal delivery clearly convey a polite refusal, showing strong alignment between the speaker's words and their tone. However, the 16% Transcript Gap Score indicates that minor pacing adjustments or hesitations in the raw audio slightly tempered the definitive nature of the text.",
+        "eli5Summary": "It's like telling a friend \"No thank you\" while gently trailing off your voice—even without hearing the exact words, your ears and brain both instantly know you're turning them down kindly."
+      }
+    }
+  ]
+}

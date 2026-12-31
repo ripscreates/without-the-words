@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('wtw-color-scheme') ?? 'light dark';
+    } catch {}
+  </script>
+  <title>Without the Words | Research4Humans Sound &amp; Speech Lab</title>
+  <meta name="description" content="Explore what survives in a voice when you do not speak the language, and measure the Transcript Gap when AI flattens speech into cleaned text.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand-lockup">
+        <span class="brand-star" aria-hidden="true">✳</span>
+        <div>
+          <p class="eyebrow">Research4Humans · Sound &amp; Speech Lab</p>
+          <p class="brand-sub">Cross-language voice perception &amp; Transcript Gap prototype</p>
+        </div>
+      </div>
+
+      <nav class="header-controls" aria-label="Display and guide controls">
+        <button type="button" id="eli5-toggle" class="pill-btn" aria-pressed="false">
+          <span class="btn-dot" aria-hidden="true"></span>
+          <span>Explain like I’m 5</span>
+        </button>
+        <button type="button" id="motion-toggle" class="pill-btn">Pause motion</button>
+        <button type="button" id="theme-toggle" class="pill-btn" aria-label="Toggle color theme">
+          <span class="theme-label-dark">Dark theme</span>
+          <span class="theme-label-light">Light theme</span>
+        </button>
+        <button type="button" id="methods-btn" class="pill-btn">Methods &amp; ethics</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Three-act interactive lab · No login required</p>
+        <h1 id="main-heading" tabindex="-1">
+          What survives <em>without the words</em>?
+        </h1>
+        <p class="hero-lead" data-copy-research="Listen to short voices in languages you do not speak, measure how much pragmatic meaning disappears when speech is flattened into a cleaned transcript, and hear what survives expressive translation."
+           data-copy-eli5="Hear a short voice in a language you do not know, guess what the speaker really means from how they sound, and see how much meaning gets lost when computers only read the typed words.">
+          Listen to short voices in languages you do not speak, measure how much pragmatic meaning disappears when speech is flattened into a cleaned transcript, and hear what survives expressive translation.
+        </p>
+
+        <div class="caveat-banner" role="note">
+          <strong>Educational demo, not a study or emotion detector.</strong>
+          <span>Scores reflect audible delivery patterns (pacing, pauses, inflection) — never a speaker’s private feelings, honesty, or intent. Demo choices stay in your browser.</span>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-hidden="true">
+        <svg class="stick-stage" viewBox="0 0 320 210" fill="none">
+          <!-- Warm paper stage frame -->
+          <rect x="8" y="8" width="304" height="194" rx="22" class="stage-bg" />
+          <!-- Left stick figure speaking -->
+          <g class="figure-speaker">
+            <circle cx="72" cy="68" r="18" class="stroke-ink" stroke-width="5" />
+            <path d="M72 86 L72 138 M72 104 L46 122 M72 104 L102 96 M72 138 L54 176 M72 138 L90 176" class="stroke-ink" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+          <!-- Acoustic waves traveling across -->
+          <g class="wave-arcs">
+            <path d="M118 76 Q130 98 118 120" class="stroke-accent wave-1" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M138 64 Q156 98 138 132" class="stroke-amber wave-2" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M160 54 Q182 98 160 142" class="stroke-accent wave-3" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M184 68 Q200 98 184 128" class="stroke-amber wave-4" stroke-width="4" stroke-linecap="round" />
+          </g>
+          <!-- Right stick figure listening -->
+          <g class="figure-listener">
+            <circle cx="246" cy="68" r="18" class="stroke-ink" stroke-width="5" />
+            <path d="M246 86 L246 138 M246 104 L218 96 M246 104 L270 124 M246 138 L228 176 M246 138 L264 176" class="stroke-ink" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Listening ear cue -->
+            <path d="M222 64 Q212 70 220 78" class="stroke-accent" stroke-width="4" stroke-linecap="round" />
+          </g>
+          <!-- Caption strip -->
+          <text x="160" y="191" text-anchor="middle" class="stage-caption">VOICE CUES → TRANSCRIPT GAP → EXPRESSIVE TRANSLATION</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Primary workspace tabs -->
+    <section class="workspace">
+      <div class="tablist" role="tablist" aria-label="Lab modes">
+        <button type="button" role="tab" id="tab-curated" aria-selected="true" tabindex="0">
+          <span class="tab-badge" aria-hidden="true">01</span>
+          <span>5-Language Lab (3 Acts)</span>
+        </button>
+        <button type="button" role="tab" id="tab-live" aria-selected="false" tabindex="-1">
+          <span class="tab-badge" aria-hidden="true">02</span>
+          <span>Live Voice Studio</span>
+        </button>
+      </div>
+
+      <!-- TAB PANEL 1: 5-LANGUAGE LAB -->
+      <div id="panel-curated" role="tabpanel" aria-labelledby="tab-curated">
+        <div class="panel-body">
+          <div id="pack-empty-notice" class="status-box" hidden>
+            <h2>Starter audio pack pending generation</h2>
+            <p>The 5-language curated pack has not been synthesized on this server yet. Once generated, all 10 clips across Japanese, Korean, Hindi, Spanish, and French load automatically here.</p>
+          </div>
+
+          <div id="curated-app" hidden>
+            <!-- Language filter bar -->
+            <div class="control-strip">
+              <div>
+                <p class="eyebrow">Step 1 · Pick a language you do not speak</p>
+                <div id="language-pills" class="pill-row" role="group" aria-label="Choose language"></div>
+              </div>
+              <div class="score-pill" aria-live="polite">
+                <span class="eyebrow">Your Prosody Score</span>
+                <strong id="human-score">0 / 0</strong>
+              </div>
+            </div>
+
+            <!-- Clip selector within chosen language -->
+            <div id="clip-pills" class="clip-switcher" role="group" aria-label="Select clip"></div>
+
+            <!-- ACT 1: BLIND LISTENING -->
+            <article class="card act-card" id="act-1">
+              <div class="act-header">
+                <span class="act-tag">ACT 01 · BLIND LISTENING</span>
+                <h2 id="act1-title">Hear the delivery first — words stay hidden</h2>
+              </div>
+
+              <div class="player-shell">
+                <button type="button" id="source-play-btn" class="primary-btn">
+                  <span aria-hidden="true">▶</span> Play voice clip
+                </button>
+                <div class="wave-wrap">
+                  <canvas id="source-waveform" width="520" height="64" aria-hidden="true"></canvas>
+                  <div class="player-meta">
+                    <span id="clip-lang-badge" class="mono-chip"></span>
+                    <span id="clip-duration-badge" class="mono-chip"></span>
+                    <span id="clip-status" class="muted-note" aria-live="polite">Ready to play</span>
+                  </div>
+                </div>
+                <audio id="source-audio" preload="metadata"></audio>
+              </div>
+
+              <fieldset class="stance-fieldset">
+                <legend data-copy-research="Which communicative stance best matches the speaker’s delivery?"
+                        data-copy-eli5="How does this speaker sound to you, even without knowing the words?">
+                  Which communicative stance best matches the speaker’s delivery?
+                </legend>
+                <div id="stance-options" class="stance-grid"></div>
+              </fieldset>
+
+              <div class="act-actions">
+                <button type="button" id="reveal-btn" class="primary-btn" disabled>Reveal the Transcript Gap →</button>
+                <button type="button" id="skip-reveal-btn" class="ghost-btn">Peek without guessing</button>
+              </div>
+            </article>
+
+            <!-- ACT 2: TRANSCRIPT GAP REVEAL -->
+            <article class="card act-card" id="act-2" hidden>
+              <div class="act-header">
+                <span class="act-tag">ACT 02 · THE TRANSCRIPT GAP</span>
+                <h2 id="act2-headline">What words kept — and what cleaned text missed</h2>
+              </div>
+
+              <div id="guess-outcome" class="outcome-banner" aria-live="polite"></div>
+
+              <div class="gap-hero-grid">
+                <div class="gap-metric-card">
+                  <p class="eyebrow">Transcript Gap Score</p>
+                  <p class="gap-number" id="gap-score-value">0%</p>
+                  <p class="gap-caption"
+                     data-copy-research="Total Variation Distance between calibrated probability distributions when scoring Cleaned Transcript Only vs. Raw Audio Only."
+                     data-copy-eli5="How much the computer changed its mind once it actually heard the voice instead of only reading the typed words.">
+                    Total Variation Distance between calibrated probability distributions when scoring Cleaned Transcript Only vs. Raw Audio Only.
+                  </p>
+                </div>
+
+                <div class="summary-card">
+                  <p class="eyebrow">What happened here</p>
+                  <p id="gap-explanation" class="explanation-text"></p>
+                  <p id="clip-design-note" class="muted-note"></p>
+                </div>
+              </div>
+
+              <!-- Verbatim vs Smart transcript diff -->
+              <div class="transcript-grid">
+                <div class="subcard">
+                  <p class="eyebrow">Verbatim transcript (with pauses &amp; fillers)</p>
+                  <p id="verbatim-text" class="transcript-line"></p>
+                  <p id="romanization-line" class="romanization-line" hidden></p>
+                  <p class="gloss-line"><strong>Literal English gloss:</strong> <span id="english-gloss"></span></p>
+                </div>
+                <div class="subcard">
+                  <p class="eyebrow">Smart cleaned transcript (what typical text pipelines read)</p>
+                  <p id="smart-text" class="transcript-line"></p>
+                  <p id="stripped-note" class="muted-note"></p>
+                  <div id="word-timing-row" class="timing-chips" aria-label="Word timestamps"></div>
+                </div>
+              </div>
+
+              <!-- 3-Channel ablation bars + accessible data table -->
+              <div class="ablation-block">
+                <h3>Channel-by-channel comparison</h3>
+                <p class="muted-note"
+                   data-copy-research="Each bar shows calibrated stance confidence when only one channel is visible."
+                   data-copy-eli5="Compare what a computer guesses from typed words alone, from the voice alone, and from both together.">
+                  Each bar shows calibrated stance confidence when only one channel is visible.
+                </p>
+                <div id="ablation-cards" class="ablation-grid"></div>
+
+                <details class="table-disclosure">
+                  <summary>View full probability table (accessible data view)</summary>
+                  <div class="table-scroll">
+                    <table class="data-table">
+                      <caption>Calibrated stance probabilities across text-only, audio-only, and combined channels</caption>
+                      <thead>
+                        <tr>
+                          <th scope="col">Pragmatic Stance</th>
+                          <th scope="col">Cleaned Text Only</th>
+                          <th scope="col">Raw Audio Only</th>
+                          <th scope="col">Audio + Text</th>
+                        </tr>
+                      </thead>
+                      <tbody id="ablation-table-body"></tbody>
+                    </table>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <!-- ACT 3: WHAT SURVIVES TRANSLATION -->
+            <article class="card act-card" id="act-3" hidden>
+              <div class="act-header">
+                <span class="act-tag">ACT 03 · WHAT SURVIVES TRANSLATION?</span>
+                <h2>Hear flat text translation vs. expressive speech translation</h2>
+              </div>
+              <p class="muted-note"
+                 data-copy-research="Listen back-to-back: a standard speech-to-text → text-translation → neutral-voice pipeline versus direct speech-to-speech translation that preserves speaker cadence."
+                 data-copy-eli5="Play both English versions: the first turns the voice into plain text first (so the tone disappears), while the second carries the speaker’s rhythm and attitude across languages.">
+                Listen back-to-back: a standard speech-to-text → text-translation → neutral-voice pipeline versus direct speech-to-speech translation that preserves speaker cadence.
+              </p>
+
+              <div class="ab-grid">
+                <div class="subcard ab-card">
+                  <p class="eyebrow">Baseline A · Flat text pipeline</p>
+                  <p class="ab-tag">Cleaned text → text translate → neutral voice</p>
+                  <p id="flat-translation-text" class="transcript-line"></p>
+                  <audio id="flat-audio" controls preload="metadata"></audio>
+                </div>
+
+                <div class="subcard ab-card ab-card-expressive">
+                  <p class="eyebrow">Comparison B · Expressive speech-to-speech</p>
+                  <p class="ab-tag">Direct audio-to-audio preserving prosody &amp; pacing</p>
+                  <p id="expressive-translation-text" class="transcript-line"></p>
+                  <audio id="expressive-audio" controls preload="metadata"></audio>
+                  <p id="expressive-fallback-note" class="muted-note" hidden></p>
+                </div>
+              </div>
+
+              <div class="act-actions">
+                <button type="button" id="next-clip-btn" class="primary-btn">Try another clip →</button>
+                <button type="button" id="jump-live-btn" class="ghost-btn">Test your own voice in Live Studio</button>
+              </div>
+            </article>
+
+            <!-- SESSION SCORECARD: HUMAN EAR VS TEXT AI VS AUDIO AI -->
+            <article class="card scorecard-card" id="session-scorecard" hidden>
+              <div class="act-header">
+                <span class="act-tag">SESSION SCORECARD · HUMAN VS. AI CHANNELS</span>
+                <h2 id="scorecard-title">Your ear vs. text-only AI vs. audio-only AI</h2>
+              </div>
+              <p class="muted-note" id="scorecard-subtitle"
+                 data-copy-research="Across the clips you guessed blindly in this browser session, compare human prosody accuracy against cleaned-transcript scoring and raw-audio scoring."
+                 data-copy-eli5="See how well your ears did compared to a computer reading only typed words versus a computer listening to the actual voice.">
+                Across the clips you guessed blindly in this browser session, compare human prosody accuracy against cleaned-transcript scoring and raw-audio scoring.
+              </p>
+
+              <div class="scorecard-bars" id="scorecard-bars"></div>
+
+              <p id="scorecard-insight" class="explanation-text"></p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB PANEL 2: LIVE VOICE STUDIO -->
+      <div id="panel-live" role="tabpanel" aria-labelledby="tab-live" hidden="until-found">
+        <div class="panel-body">
+          <article class="card">
+            <div class="act-header">
+              <span class="act-tag">LIVE STUDIO · OPT-IN VOICE AUDIT</span>
+              <h2>Test the Transcript Gap on your own voice</h2>
+            </div>
+            <p class="muted-note"
+               data-copy-research="Try saying a literal positive phrase ('Sure, that should work great') with obvious hesitation or dry irony — or upload a short WAV clip (max 15 s). Audio is processed in memory and discarded immediately."
+               data-copy-eli5="Try saying something nice like 'Sure, that sounds great!' in a super doubtful or teasing voice. Nothing is saved — we only check how your tone compares to the typed words.">
+              Try saying a literal positive phrase ("Sure, that should work great") with obvious hesitation or dry irony — or upload a short WAV clip (max 15 s). Audio is processed in memory and discarded immediately.
+            </p>
+
+            <div id="live-unavailable-alert" class="status-box" role="status" hidden>
+              <strong>Live Voice Studio is currently switched off.</strong>
+              <p class="muted-note">The lab host keeps live API recording paused between demo sessions to protect quota and privacy. All 10 clips in the <strong>5-Language Lab</strong> tab are open and instant.</p>
+            </div>
+
+            <div class="studio-controls">
+              <div class="record-box">
+                <button type="button" id="record-btn" class="primary-btn">Start 10s mic recording</button>
+                <span id="record-timer" class="mono-chip" aria-live="polite">0.0 s</span>
+              </div>
+
+              <div class="upload-box">
+                <label for="wav-file-input" class="file-label">Or choose a local WAV file (≤ 15 s, 5 MB)</label>
+                <input type="file" id="wav-file-input" accept=".wav,audio/wav">
+              </div>
+
+              <div class="studio-selects">
+                <div class="field-group">
+                  <label for="live-source-lang">Spoken language</label>
+                  <select id="live-source-lang">
+                    <option value="auto">Auto-detect</option>
+                    <option value="en-US">English</option>
+                    <option value="ja-JP">Japanese (日本語)</option>
+                    <option value="ko-KR">Korean (한국어)</option>
+                    <option value="hi-IN">Hindi (हिन्दी)</option>
+                    <option value="es-MX">Spanish (Español)</option>
+                    <option value="fr-FR">French (Français)</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label for="live-target-lang">Translate delivery into</label>
+                  <select id="live-target-lang">
+                    <option value="es">Spanish (Español)</option>
+                    <option value="ja">Japanese (日本語)</option>
+                    <option value="fr">French (Français)</option>
+                    <option value="ko">Korean (한국어)</option>
+                    <option value="hi">Hindi (हिन्दी)</option>
+                    <option value="en">English</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div id="live-preview-row" class="preview-strip" hidden>
+              <audio id="live-preview-audio" controls></audio>
+              <div class="act-actions">
+                <button type="button" id="run-live-audit-btn" class="primary-btn">Run Transcript Gap Audit</button>
+                <button type="button" id="run-live-translate-btn" class="ghost-btn">Compare Expressive vs. Flat Translation</button>
+              </div>
+            </div>
+
+            <div id="live-progress" class="progress-row" hidden>
+              <progress aria-label="Analyzing voice clip"></progress>
+              <span id="live-progress-label">Running verbatim vs. smart transcription and channel ablation…</span>
+            </div>
+
+            <div id="live-error" class="alert-banner" role="alert" hidden></div>
+
+            <div id="live-results" hidden>
+              <div class="gap-hero-grid">
+                <div class="gap-metric-card">
+                  <p class="eyebrow">Your Transcript Gap</p>
+                  <p class="gap-number" id="live-gap-value">0%</p>
+                  <p class="gap-caption">Probability shift between your cleaned text and your actual vocal delivery.</p>
+                </div>
+                <div class="summary-card">
+                  <p class="eyebrow">Takeaway</p>
+                  <p id="live-explanation" class="explanation-text"></p>
+                </div>
+              </div>
+
+              <div class="transcript-grid">
+                <div class="subcard">
+                  <p class="eyebrow">Verbatim transcript</p>
+                  <p id="live-verbatim" class="transcript-line"></p>
+                </div>
+                <div class="subcard">
+                  <p class="eyebrow">Smart cleaned transcript</p>
+                  <p id="live-smart" class="transcript-line"></p>
+                </div>
+              </div>
+
+              <div id="live-ablation-cards" class="ablation-grid"></div>
+            </div>
+
+            <div id="live-translation-results" hidden>
+              <h3>Cross-language delivery check</h3>
+              <div class="ab-grid">
+                <div class="subcard ab-card">
+                  <p class="eyebrow">Baseline A · Flat text translation</p>
+                  <p id="live-flat-text" class="transcript-line"></p>
+                  <audio id="live-flat-audio" controls></audio>
+                </div>
+                <div class="subcard ab-card ab-card-expressive">
+                  <p class="eyebrow">Comparison B · Expressive speech-to-speech</p>
+                  <p id="live-expressive-text" class="transcript-line"></p>
+                  <audio id="live-expressive-audio" controls></audio>
+                  <p id="live-expressive-err" class="muted-note" hidden></p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>
+        <strong>Research4Humans</strong> · Studying how voice, face, and body shape human judgment beyond words.
+      </p>
+      <p class="muted-note">
+        Public educational prototype · Cleared synthetic starter stimuli · Zero persistent audio storage.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Native accessible dialog for Methods, Provenance & Ethics -->
+  <dialog id="methods-dialog" class="r4h-dialog" aria-labelledby="methods-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h2 id="methods-title">Methods, Provenance &amp; Ethics</h2>
+        <button type="button" id="close-methods-btn" class="pill-btn">Close</button>
+      </div>
+      <div class="dialog-body">
+        <h3>What is the Transcript Gap Score?</h3>
+        <p>
+          For every clip, we evaluate the exact same 5-stance pragmatic rubric three times under controlled channel ablations:
+          <strong>Cleaned Transcript Only</strong>, <strong>Raw Audio Only</strong>, and <strong>Audio + Transcript</strong>.
+          The Transcript Gap Score is the Total Variation Distance (<code>0.5 × Σ |P_audio(s) − P_text(s)|</code>), ranging from
+          <code>0%</code> (text and voice agree completely) to <code>100%</code> (complete shift in pragmatic reading).
+        </p>
+
+        <h3>Interpretation limits</h3>
+        <p>
+          Audible prosody is a communicative cue, not a direct window into a person’s internal feelings, truth, or mental state.
+          This interactive demo is strictly for education and HCI methods exploration — it is not a recruiting research study and not a diagnostic tool.
+        </p>
+
+        <h3>Stimuli provenance &amp; privacy</h3>
+        <p>
+          All 10 starter clips (Japanese, Korean, Hindi, Spanish, and French) are freshly synthesized original scripts with SHA-256 hashes recorded in the public manifest — cleanly separate from Cue Lens IRB review materials and participant studies.
+          In Live Studio, microphone capture only begins when you click record, audio is encoded locally in your browser, and server requests are processed strictly in memory and discarded immediately.
+        </p>
+        <div id="provenance-list" class="provenance-box"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
