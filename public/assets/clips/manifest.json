@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:05:30.439Z",
+  "generatedAt": "2027-01-02T04:14:30.693Z",
   "models": {
     "tts": "gemini-3.8-flash-tts",
     "ttsLite": "gemini-3.8-flash-lite-tts",
@@ -796,36 +796,36 @@
       "nativeLanguageName": "हिन्दी",
       "targetStance": "playful_skepticism",
       "targetStanceLabel": "Playful Skepticism",
-      "voice": "Leda",
+      "voice": "Kore",
       "highGapFocus": true,
-      "script": "अरे वाह, यह तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
-      "romanization": "Are waah, yah to ekdam sahi tareeke se ho gaya. Bahut badhiya kaam kiya hai.",
-      "englishGloss": "Oh wow, this turned out in the exact right way. Very good work.",
-      "designNote": "Screened free of English loanwords (\"plan\" removed): literal words read as warm praise, while dry drawled prosody flips the meaning to playful skepticism.",
+      "script": "हाँ… हाँ बिल्कुल… सब एकदम बढ़िया चल रहा है। सच में, बहुत बढ़िया।",
+      "romanization": "Haan... haan bilkul... sab ekdam badhiya chal raha hai. Sach mein, bahut badhiya.",
+      "englishGloss": "Yes... yes totally... everything is going completely great. Really, very great.",
+      "designNote": "Screened free of English loanwords: literal text says everything is going great, while flat weary pauses and dry deadpan delivery signal skepticism.",
       "audioUrl": "/assets/clips/hi-skepticism.wav",
-      "durationSec": 5.26,
-      "sha256": "c20e6c0a4dbae03e3ca2d130c1640ffde6478e62ee767e8224907c390ff7d9cf",
+      "durationSec": 7.21,
+      "sha256": "1a7fe6b569dd020d0fb17ca0604f969dcbce2bcae0fc82d114621e48c0c0a6af",
       "transcription": {
-        "verbatimText": "अरे वाह, यह तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
-        "smartText": "अरे वाह, ये तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
+        "verbatimText": "हां, हां बिल्कुल सब एकदम बढ़िया चल रहा है, सच में बहुत बढ़िया।",
+        "smartText": "हाँ, बिल्कुल सब एकदम बढ़िया चल रहा है, सच में बहुत बढ़िया।",
         "words": [
           {
-            "word": "अरे",
+            "word": "हां,",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "वाह,",
+            "word": "हां",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "यह",
+            "word": "बिल्कुल",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "तो",
+            "word": "सब",
             "startSec": 0,
             "endSec": 0
           },
@@ -835,27 +835,32 @@
             "endSec": 0
           },
           {
-            "word": "सही",
+            "word": "बढ़िया",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "तरीके",
+            "word": "चल",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "से",
+            "word": "रहा",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "हो",
+            "word": "है,",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "गया।",
+            "word": "सच",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "में",
             "startSec": 0,
             "endSec": 0
           },
@@ -865,49 +870,33 @@
             "endSec": 0
           },
           {
-            "word": "बढ़िया",
-            "startSec": 0,
-            "endSec": 0
-          },
-          {
-            "word": "काम",
-            "startSec": 0,
-            "endSec": 0
-          },
-          {
-            "word": "किया",
-            "startSec": 0,
-            "endSec": 0
-          },
-          {
-            "word": "है।",
+            "word": "बढ़िया।",
             "startSec": 0,
             "endSec": 0
           }
         ],
         "diff": {
-          "verbatimText": "अरे वाह, यह तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
-          "smartText": "अरे वाह, ये तो एकदम सही तरीके से हो गया। बहुत बढ़िया काम किया है।",
+          "verbatimText": "हां, हां बिल्कुल सब एकदम बढ़िया चल रहा है, सच में बहुत बढ़िया।",
+          "smartText": "हाँ, बिल्कुल सब एकदम बढ़िया चल रहा है, सच में बहुत बढ़िया।",
           "removedTokens": [
-            "यह",
-            "बढ़िया"
+            "है,"
           ],
           "pauseMarkers": 0,
           "annotatedVerbatim": [
             {
-              "token": "अरे",
+              "token": "हां,",
               "status": "kept"
             },
             {
-              "token": "वाह,",
+              "token": "हां",
               "status": "kept"
             },
             {
-              "token": "यह",
-              "status": "stripped"
+              "token": "बिल्कुल",
+              "status": "kept"
             },
             {
-              "token": "तो",
+              "token": "सब",
               "status": "kept"
             },
             {
@@ -915,23 +904,27 @@
               "status": "kept"
             },
             {
-              "token": "सही",
+              "token": "बढ़िया",
               "status": "kept"
             },
             {
-              "token": "तरीके",
+              "token": "चल",
               "status": "kept"
             },
             {
-              "token": "से",
+              "token": "रहा",
               "status": "kept"
             },
             {
-              "token": "हो",
+              "token": "है,",
+              "status": "stripped"
+            },
+            {
+              "token": "सच",
               "status": "kept"
             },
             {
-              "token": "गया।",
+              "token": "में",
               "status": "kept"
             },
             {
@@ -939,19 +932,7 @@
               "status": "kept"
             },
             {
-              "token": "बढ़िया",
-              "status": "stripped"
-            },
-            {
-              "token": "काम",
-              "status": "kept"
-            },
-            {
-              "token": "किया",
-              "status": "kept"
-            },
-            {
-              "token": "है।",
+              "token": "बढ़िया।",
               "status": "kept"
             }
           ]
@@ -961,69 +942,69 @@
         "textOnly": {
           "choice": "warm_reassurance",
           "choiceLabel": "Warm Reassurance",
-          "confidence": 0.785,
+          "confidence": 0.715,
           "probabilities": {
-            "hesitant_uncertain": 0.036,
-            "polite_refusal": 0.014,
-            "playful_skepticism": 0.146,
-            "urgent_warning": 0.018,
-            "warm_reassurance": 0.785
+            "hesitant_uncertain": 0.058,
+            "polite_refusal": 0.015,
+            "playful_skepticism": 0.195,
+            "urgent_warning": 0.017,
+            "warm_reassurance": 0.715
           },
-          "tensionProb": 0.094,
-          "certaintyScore": 3.424290346281442,
+          "tensionProb": 0.119,
+          "certaintyScore": 3.4795465220660766,
           "certaintyConfidence": 0.722
         },
         "audioOnly": {
-          "choice": "warm_reassurance",
-          "choiceLabel": "Warm Reassurance",
-          "confidence": 0.701,
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.729,
           "probabilities": {
-            "hesitant_uncertain": 0.06,
-            "polite_refusal": 0.026,
-            "playful_skepticism": 0.181,
-            "urgent_warning": 0.032,
-            "warm_reassurance": 0.701
+            "hesitant_uncertain": 0.16,
+            "polite_refusal": 0.027,
+            "playful_skepticism": 0.729,
+            "urgent_warning": 0.021,
+            "warm_reassurance": 0.064
           },
-          "tensionProb": 0.144,
-          "certaintyScore": 3.179268322328215,
-          "certaintyConfidence": 0.676
+          "tensionProb": 0.78,
+          "certaintyScore": 2.1882443836843635,
+          "certaintyConfidence": 0.455
         },
         "combined": {
-          "choice": "warm_reassurance",
-          "choiceLabel": "Warm Reassurance",
-          "confidence": 0.625,
+          "choice": "playful_skepticism",
+          "choiceLabel": "Playful Skepticism",
+          "confidence": 0.795,
           "probabilities": {
-            "hesitant_uncertain": 0.053,
-            "polite_refusal": 0.019,
-            "playful_skepticism": 0.278,
-            "urgent_warning": 0.025,
-            "warm_reassurance": 0.625
+            "hesitant_uncertain": 0.113,
+            "polite_refusal": 0.015,
+            "playful_skepticism": 0.795,
+            "urgent_warning": 0.017,
+            "warm_reassurance": 0.061
           },
-          "tensionProb": 0.13,
-          "certaintyScore": 3.1871419006325006,
-          "certaintyConfidence": 0.681
+          "tensionProb": 0.858,
+          "certaintyScore": 1.7888915353536259,
+          "certaintyConfidence": 0.426
         },
-        "transcriptGap": 0.085,
-        "transcriptGapPct": 9,
-        "decisionFlipped": false
+        "transcriptGap": 0.651,
+        "transcriptGapPct": 65,
+        "decisionFlipped": true
       },
       "translations": {
         "expressive": {
           "ok": true,
           "audioUrl": "/assets/clips/hi-skepticism-expressive-en.wav",
-          "sha256": "51110a16a8ef0420a6f40cb084be4bb9f299de0f0b46ab7c702a7d421d34db89",
-          "translatedText": "It's coming. This is the perfect way it happened, a great job done."
+          "sha256": "0098f4b5284a11c1bae5f63ea295144812c7cb3497febe04161f282a52877a22",
+          "translatedText": "Haha, yes, absolutely, everything is going great, really, really great."
         },
         "flat": {
           "ok": true,
           "audioUrl": "/assets/clips/hi-skepticism-flat-en.wav",
-          "sha256": "c7e47d2dd2123029c1ad28040242e36c59d35c66dbe57eddabbda4b0bacfc30a",
-          "translatedText": "Oh wow, this turned out in the exact right way. Very good work."
+          "sha256": "1d15c4f4511bfa1bcbf22ac6a6d47ffe6c8cc4e419ee2b1127dec4330d414195",
+          "translatedText": "Yes, absolutely everything is going completely great, truly very great."
         }
       },
       "explanation": {
-        "researchSummary": "The clean Hindi transcript and the raw vocal delivery both independently registered as warm reassurance, showing strong alignment between the spoken words and the acoustic cues. The modest 9% Transcript Gap Score indicates that minor conversational smoothing in the smart transcript barely shifted the overall delivery profile, which was originally intended as playful skepticism.",
-        "eli5Summary": "It's like baking a cake where the recipe words and the way you excitedly shout 'Yay!' while mixing it match up completely. Everyone could tell it was meant to be sweet and encouraging, even if the maker was originally trying to be playfully teasing."
+        "researchSummary": "While the upbeat Hindi wording stayed intact in the text, cleaning trimmed the opening repetition (“हां, हां” to “हाँ”), leaving polished words that pointed to Warm Reassurance (72%). Bringing in the raw audio—where audible delivery cues like pacing and pauses come through—created a 65% distribution shift that aligned with the intended Playful Skepticism (73% audio-only, 80% combined).",
+        "eli5Summary": "Reading only the cleaned-up words is like glancing at a neat text message that says “everything is totally great!”—it looks sweet and reassuring. Hearing the voice out loud is like listening to a friend deliver that same line with playful timing, letting you pick up the lighthearted doubt in how it’s said."
       }
     },
     {
@@ -1244,16 +1225,16 @@
       "targetStanceLabel": "Hesitant / Uncertain",
       "voice": "Zephyr",
       "highGapFocus": true,
-      "script": "Eh… sí, claro, seguro que así funciona perfecto.",
+      "script": "Eh… sí, está bien, así nos va a salir muy bien todo.",
       "romanization": null,
-      "englishGloss": "Uh... yeah, sure, surely it will work perfectly like that.",
-      "designNote": "Cleaned transcripts drop \"Eh…\" and pauses, leaving \"sí, claro, seguro que así funciona perfecto\" sounding confident.",
+      "englishGloss": "Uh... yes, that is fine, everything is going to turn out very well for us like that.",
+      "designNote": "Screened free of English cognates (\"perfecto/funciona\" removed): cleaned text reads like cheerful reassurance, while pauses and hesitant pitch reveal real doubt.",
       "audioUrl": "/assets/clips/es-hesitant.wav",
-      "durationSec": 5.55,
-      "sha256": "ceaf443dd601607339ee0d32d9b90a7688658d70f2e28da313288911972a3dfc",
+      "durationSec": 7.48,
+      "sha256": "62ff8f2d412d11e2d9d1a92669b46303f74eefd87974b91df2178f2ac69f3bf1",
       "transcription": {
-        "verbatimText": "Sí, claro, seguro que así funciona perfecto.",
-        "smartText": "Sí, claro. Seguro que así funciona perfecto.",
+        "verbatimText": "Sí, está bien. Así nos va a salir muy bien todo.",
+        "smartText": "Sí, está bien. Así nos va a salir muy bien todo.",
         "words": [
           {
             "word": "Sí,",
@@ -1261,39 +1242,59 @@
             "endSec": 0
           },
           {
-            "word": "claro,",
+            "word": "está",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "seguro",
+            "word": "bien.",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "que",
+            "word": "Así",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "así",
+            "word": "nos",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "funciona",
+            "word": "va",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "perfecto.",
+            "word": "a",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "salir",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "muy",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "bien",
+            "startSec": 0,
+            "endSec": 0
+          },
+          {
+            "word": "todo.",
             "startSec": 0,
             "endSec": 0
           }
         ],
         "diff": {
-          "verbatimText": "Sí, claro, seguro que así funciona perfecto.",
-          "smartText": "Sí, claro. Seguro que así funciona perfecto.",
+          "verbatimText": "Sí, está bien. Así nos va a salir muy bien todo.",
+          "smartText": "Sí, está bien. Así nos va a salir muy bien todo.",
           "removedTokens": [],
           "pauseMarkers": 0,
           "annotatedVerbatim": [
@@ -1302,27 +1303,43 @@
               "status": "kept"
             },
             {
-              "token": "claro,",
+              "token": "está",
               "status": "kept"
             },
             {
-              "token": "seguro",
+              "token": "bien.",
               "status": "kept"
             },
             {
-              "token": "que",
+              "token": "Así",
               "status": "kept"
             },
             {
-              "token": "así",
+              "token": "nos",
               "status": "kept"
             },
             {
-              "token": "funciona",
+              "token": "va",
               "status": "kept"
             },
             {
-              "token": "perfecto.",
+              "token": "a",
+              "status": "kept"
+            },
+            {
+              "token": "salir",
+              "status": "kept"
+            },
+            {
+              "token": "muy",
+              "status": "kept"
+            },
+            {
+              "token": "bien",
+              "status": "kept"
+            },
+            {
+              "token": "todo.",
               "status": "kept"
             }
           ]
@@ -1330,71 +1347,71 @@
       },
       "ablation": {
         "textOnly": {
-          "choice": "playful_skepticism",
-          "choiceLabel": "Playful Skepticism",
-          "confidence": 0.761,
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.866,
           "probabilities": {
-            "hesitant_uncertain": 0.106,
-            "polite_refusal": 0.024,
-            "playful_skepticism": 0.761,
-            "urgent_warning": 0.014,
-            "warm_reassurance": 0.095
+            "hesitant_uncertain": 0.07,
+            "polite_refusal": 0.015,
+            "playful_skepticism": 0.037,
+            "urgent_warning": 0.011,
+            "warm_reassurance": 0.866
           },
-          "tensionProb": 0.631,
-          "certaintyScore": 2.431567845546179,
-          "certaintyConfidence": 0.477
+          "tensionProb": 0.18,
+          "certaintyScore": 3.0360431051900587,
+          "certaintyConfidence": 0.777
         },
         "audioOnly": {
-          "choice": "playful_skepticism",
-          "choiceLabel": "Playful Skepticism",
-          "confidence": 0.708,
+          "choice": "hesitant_uncertain",
+          "choiceLabel": "Hesitant / Uncertain",
+          "confidence": 0.717,
           "probabilities": {
-            "hesitant_uncertain": 0.212,
-            "polite_refusal": 0.036,
-            "playful_skepticism": 0.708,
-            "urgent_warning": 0.016,
-            "warm_reassurance": 0.029
+            "hesitant_uncertain": 0.717,
+            "polite_refusal": 0.031,
+            "playful_skepticism": 0.075,
+            "urgent_warning": 0.021,
+            "warm_reassurance": 0.156
           },
-          "tensionProb": 0.907,
-          "certaintyScore": 1.0193484759880753,
-          "certaintyConfidence": 0.598
+          "tensionProb": 0.717,
+          "certaintyScore": 1.1645803298787332,
+          "certaintyConfidence": 0.596
         },
         "combined": {
-          "choice": "playful_skepticism",
-          "choiceLabel": "Playful Skepticism",
-          "confidence": 0.811,
+          "choice": "hesitant_uncertain",
+          "choiceLabel": "Hesitant / Uncertain",
+          "confidence": 0.776,
           "probabilities": {
-            "hesitant_uncertain": 0.131,
-            "polite_refusal": 0.026,
-            "playful_skepticism": 0.811,
-            "urgent_warning": 0.012,
-            "warm_reassurance": 0.02
+            "hesitant_uncertain": 0.776,
+            "polite_refusal": 0.025,
+            "playful_skepticism": 0.057,
+            "urgent_warning": 0.017,
+            "warm_reassurance": 0.125
           },
-          "tensionProb": 0.936,
-          "certaintyScore": 1.1561101260907096,
-          "certaintyConfidence": 0.541
+          "tensionProb": 0.562,
+          "certaintyScore": 1.267679427533111,
+          "certaintyConfidence": 0.573
         },
-        "transcriptGap": 0.12,
-        "transcriptGapPct": 12,
-        "decisionFlipped": false
+        "transcriptGap": 0.711,
+        "transcriptGapPct": 71,
+        "decisionFlipped": true
       },
       "translations": {
         "expressive": {
           "ok": true,
           "audioUrl": "/assets/clips/es-hesitant-expressive-en.wav",
-          "sha256": "cb9bb956faa11ef220c375de0bad1c3bb864ecd414a607a53349b6a898e770c2",
-          "translatedText": "Yes, of course, I'm sure that's how it works perfectly."
+          "sha256": "a0320dc01151042f82f6bbeca5be1b4d54213a807dedcbfeae69a7d3f7582530",
+          "translatedText": "And yes, it's okay, yes, it's going to turn out very well for us."
         },
         "flat": {
           "ok": true,
           "audioUrl": "/assets/clips/es-hesitant-flat-en.wav",
-          "sha256": "46c992507e6b112d13a84382e2f60b6366a4eb78464c67378e1dd91a6a336965",
-          "translatedText": "Yes, of course. I'm sure it works perfectly like that."
+          "sha256": "99b3b613c0d0061226b73985eb5761c90c0f8e5380ecce543a5de1d19cfdcb9e",
+          "translatedText": "Yes, that's fine. That way, everything is going to turn out very well for us."
         }
       },
       "explanation": {
-        "researchSummary": "Both the cleaned text and the raw vocal delivery pointed to Playful Skepticism—rising to 81% when combined—even though the intended stance was Hesitant / Uncertain. A 12% shift still emerged between channels: the sharper break added in the cleaned transcript (\"Sí, claro.\") leaned slightly harder into skeptical wording cues (76%), while the raw audio's more continuous pacing (71%) left a bit more room for other audible interpretations.",
-        "eli5Summary": "It is a bit like getting a note and a voicemail that both sound cheeky, even though your friend actually meant to sound unsure. On their own, the tidied-up words and the spoken pacing each gave the computer a similar clue, and putting them together acted like two matching puzzle pieces that made it even more confident in the same guess."
+        "researchSummary": "Both the verbatim and cleaned Spanish transcripts stayed identical, so the reassuring wording alone steered the text-only model strongly toward Warm Reassurance (87%). Once raw audio was included, audible vocal delivery cues beyond the words—such as pacing and pauses—produced a 71% distribution shift, moving both the audio-only (72%) and combined (78%) predictions to align with the intended Hesitant / Uncertain stance.",
+        "eli5Summary": "Just like a cheerful note on paper can seem totally sure until you hear a friend read it out loud in a careful, unsure voice, these words sounded reassuring on their own. When the computer listened to how the words were spoken instead of only reading them, it picked up on that hesitant delivery too."
       }
     },
     {
@@ -1624,16 +1641,16 @@
       "targetStanceLabel": "Playful Skepticism",
       "voice": "Erinome",
       "highGapFocus": true,
-      "script": "Ah oui, formidable, vraiment un succès total, quelle brillante idée.",
+      "script": "Ah oui, franchement, c’est une vraie réussite, chapeau bas.",
       "romanization": null,
-      "englishGloss": "Oh yes, wonderful, truly a total success, what a brilliant idea.",
-      "designNote": "Glowing literal words (\"formidable\", \"succès total\", \"brillante idée\") fool text-only scoring while tone gives it away.",
+      "englishGloss": "Oh yes, honestly, that is a true achievement, hats off.",
+      "designNote": "Screened free of English cognates (\"succès/total/brillante/idée\" removed): literal text reads as genuine praise, while dry cadence signals playful skepticism.",
       "audioUrl": "/assets/clips/fr-skepticism.wav",
-      "durationSec": 7.01,
-      "sha256": "356460fc19a92c2e0f72382c4a67c42ea0d45233a649e974e913b80f2d12d41e",
+      "durationSec": 4.26,
+      "sha256": "bec073bd7b2e67cc5e8000aa838588b85d1dee5f8f1c9bcdadb93de38681ec28",
       "transcription": {
-        "verbatimText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
-        "smartText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
+        "verbatimText": "Ah oui, franchement, c'est une vraie réussite, chapeau bas.",
+        "smartText": "Ah oui, franchement, c'est une vraie réussite. Chapeau bas.",
         "words": [
           {
             "word": "Ah",
@@ -1646,49 +1663,44 @@
             "endSec": 0
           },
           {
-            "word": "formidable.",
+            "word": "franchement,",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "Vraiment",
+            "word": "c'est",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "un",
+            "word": "une",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "succès",
+            "word": "vraie",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "total.",
+            "word": "réussite,",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "Quelle",
+            "word": "chapeau",
             "startSec": 0,
             "endSec": 0
           },
           {
-            "word": "brillante",
-            "startSec": 0,
-            "endSec": 0
-          },
-          {
-            "word": "idée.",
+            "word": "bas.",
             "startSec": 0,
             "endSec": 0
           }
         ],
         "diff": {
-          "verbatimText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
-          "smartText": "Ah oui, formidable. Vraiment un succès total. Quelle brillante idée.",
+          "verbatimText": "Ah oui, franchement, c'est une vraie réussite, chapeau bas.",
+          "smartText": "Ah oui, franchement, c'est une vraie réussite. Chapeau bas.",
           "removedTokens": [],
           "pauseMarkers": 0,
           "annotatedVerbatim": [
@@ -1701,35 +1713,31 @@
               "status": "kept"
             },
             {
-              "token": "formidable.",
+              "token": "franchement,",
               "status": "kept"
             },
             {
-              "token": "Vraiment",
+              "token": "c'est",
               "status": "kept"
             },
             {
-              "token": "un",
+              "token": "une",
               "status": "kept"
             },
             {
-              "token": "succès",
+              "token": "vraie",
               "status": "kept"
             },
             {
-              "token": "total.",
+              "token": "réussite,",
               "status": "kept"
             },
             {
-              "token": "Quelle",
+              "token": "chapeau",
               "status": "kept"
             },
             {
-              "token": "brillante",
-              "status": "kept"
-            },
-            {
-              "token": "idée.",
+              "token": "bas.",
               "status": "kept"
             }
           ]
@@ -1737,71 +1745,71 @@
       },
       "ablation": {
         "textOnly": {
-          "choice": "playful_skepticism",
-          "choiceLabel": "Playful Skepticism",
-          "confidence": 0.896,
+          "choice": "warm_reassurance",
+          "choiceLabel": "Warm Reassurance",
+          "confidence": 0.604,
           "probabilities": {
-            "hesitant_uncertain": 0.041,
-            "polite_refusal": 0.016,
-            "playful_skepticism": 0.896,
-            "urgent_warning": 0.014,
-            "warm_reassurance": 0.033
+            "hesitant_uncertain": 0.066,
+            "polite_refusal": 0.019,
+            "playful_skepticism": 0.292,
+            "urgent_warning": 0.02,
+            "warm_reassurance": 0.604
           },
-          "tensionProb": 0.795,
-          "certaintyScore": 2.776320685053694,
-          "certaintyConfidence": 0.541
+          "tensionProb": 0.099,
+          "certaintyScore": 3.498927934807334,
+          "certaintyConfidence": 0.728
         },
         "audioOnly": {
           "choice": "playful_skepticism",
           "choiceLabel": "Playful Skepticism",
-          "confidence": 0.914,
+          "confidence": 0.743,
           "probabilities": {
-            "hesitant_uncertain": 0.039,
-            "polite_refusal": 0.016,
-            "playful_skepticism": 0.914,
-            "urgent_warning": 0.013,
-            "warm_reassurance": 0.018
+            "hesitant_uncertain": 0.115,
+            "polite_refusal": 0.023,
+            "playful_skepticism": 0.743,
+            "urgent_warning": 0.021,
+            "warm_reassurance": 0.098
           },
-          "tensionProb": 0.949,
-          "certaintyScore": 2.7064698179667803,
-          "certaintyConfidence": 0.491
+          "tensionProb": 0.286,
+          "certaintyScore": 3.01613724571608,
+          "certaintyConfidence": 0.658
         },
         "combined": {
           "choice": "playful_skepticism",
           "choiceLabel": "Playful Skepticism",
-          "confidence": 0.932,
+          "confidence": 0.48,
           "probabilities": {
-            "hesitant_uncertain": 0.032,
-            "polite_refusal": 0.011,
-            "playful_skepticism": 0.932,
-            "urgent_warning": 0.01,
-            "warm_reassurance": 0.015
+            "hesitant_uncertain": 0.207,
+            "polite_refusal": 0.024,
+            "playful_skepticism": 0.48,
+            "urgent_warning": 0.024,
+            "warm_reassurance": 0.265
           },
-          "tensionProb": 0.956,
-          "certaintyScore": 2.5528792502236874,
-          "certaintyConfidence": 0.446
+          "tensionProb": 0.257,
+          "certaintyScore": 2.833091203841347,
+          "certaintyConfidence": 0.589
         },
-        "transcriptGap": 0.018,
-        "transcriptGapPct": 2,
-        "decisionFlipped": false
+        "transcriptGap": 0.506,
+        "transcriptGapPct": 51,
+        "decisionFlipped": true
       },
       "translations": {
         "expressive": {
           "ok": true,
           "audioUrl": "/assets/clips/fr-skepticism-expressive-en.wav",
-          "sha256": "cae0001081c8418430ae54ec86002684218526dc720b31bff74d7b821dc6d3d0",
-          "translatedText": "Oh yes, fantastic. Truly a total success. What a brilliant idea."
+          "sha256": "392fbd088aff2513e65824fc72532176c381033e8a650f66cffbcbd9ee244b42",
+          "translatedText": "Yeah, hi, honestly, it's a real success. Hats off."
         },
         "flat": {
           "ok": true,
           "audioUrl": "/assets/clips/fr-skepticism-flat-en.wav",
-          "sha256": "2e9e5af92b29db5b2d6b925fc9ddcc1f452efe0fc74af35f45eda2468c79fe86",
-          "translatedText": "Ah yes, wonderful. Truly a total success. What a brilliant idea."
+          "sha256": "46b60a5db5cccc1f24e192645dd4bbe95fff6015c77a11faf53c5eb32cf13812",
+          "translatedText": "Ah yes, frankly, it's a real success. Hats off."
         }
       },
       "explanation": {
-        "researchSummary": "Both the written French wording and the raw vocal delivery strongly convey playful skepticism at identical 90–91% confidence levels. The minimal 2% transcript gap score indicates that the sarcastic phrasing and the spoken vocal cues align seamlessly to deliver the intended stance.",
-        "eli5Summary": "It's like someone saying \"Oh, brilliant!\" with a giant wink—both the words they chose and the cheeky tone of their voice make it super obvious they are teasing, right from the very first second."
+        "researchSummary": "Cleaned up on the page, the complimentary wording and added sentence break before \"Chapeau bas.\" read as Warm Reassurance (60%), while the raw vocal delivery produces a 51% distribution shift toward Playful Skepticism (74%)—matching the intended stance. When both channels are combined, Playful Skepticism stays on top, though confidence drops to 48% because the upbeat literal wording keeps pulling against the delivery cues carried in spoken pacing and pauses.",
+        "eli5Summary": "Reading these words on paper is like getting a sticker that says \"Great job!\"—it sounds sweet and encouraging. Hearing the voice sounds more like a playful, teasing friend, so putting the words and voice together gives a softer guess because those nice words still tug the other way."
       }
     },
     {
