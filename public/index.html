@@ -10,6 +10,7 @@
     } catch {}
   </script>
   <title>Without the Words | Research4Humans Sound &amp; Speech Lab</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f4c4c'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='36' fill='%23fff7f3'%3E%E2%9C%B3%3C/text%3E%3C/svg%3E">
   <meta name="description" content="Explore what survives in a voice when you do not speak the language, and measure the Transcript Gap when AI flattens speech into cleaned text.">
   <link rel="stylesheet" href="/styles.css">
 </head>
@@ -83,7 +84,7 @@
             <path d="M222 64 Q212 70 220 78" class="stroke-accent" stroke-width="4" stroke-linecap="round" />
           </g>
           <!-- Caption strip -->
-          <text x="160" y="191" text-anchor="middle" class="stage-caption">VOICE CUES → TRANSCRIPT GAP → EXPRESSIVE TRANSLATION</text>
+          <text x="160" y="191" text-anchor="middle" class="stage-caption">VOICE CUES → TRANSCRIPT GAP → TRANSLATION</text>
         </svg>
       </div>
     </section>
@@ -172,7 +173,10 @@
 
               <div class="gap-hero-grid">
                 <div class="gap-metric-card">
-                  <p class="eyebrow">Transcript Gap Score</p>
+                  <div class="gap-metric-head">
+                    <p class="eyebrow">Transcript Gap Score</p>
+                    <span id="gap-flip-badge" class="flip-badge" hidden>Decision flipped</span>
+                  </div>
                   <p class="gap-number" id="gap-score-value">0%</p>
                   <p class="gap-caption"
                      data-copy-research="Total Variation Distance between calibrated probability distributions when scoring Cleaned Transcript Only vs. Raw Audio Only."

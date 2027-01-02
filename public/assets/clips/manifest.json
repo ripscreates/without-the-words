@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:14:30.693Z",
+  "generatedAt": "2027-01-02T04:46:25.292Z",
   "models": {
     "tts": "gemini-3.8-flash-tts",
     "ttsLite": "gemini-3.8-flash-lite-tts",
@@ -152,13 +152,18 @@
           "verbatimText": "えっと、はい、それで大丈夫です。うまくいくと思います。",
           "smartText": "はい、それで大丈夫です。うまくいくと思います。",
           "removedTokens": [
-            "えっと、はい、それで大丈夫です。うまくいくと思います。"
+            "えっと、"
           ],
           "pauseMarkers": 0,
+          "joinSpaces": false,
           "annotatedVerbatim": [
             {
-              "token": "えっと、はい、それで大丈夫です。うまくいくと思います。",
+              "token": "えっと、",
               "status": "stripped"
+            },
+            {
+              "token": "はい、それで大丈夫です。うまくいくと思います。",
+              "status": "kept"
             }
           ]
         }
@@ -353,13 +358,22 @@
           "verbatimText": "待て。今はまだそれに触らないで。危ないから。",
           "smartText": "待って、今はまだそれに触らないで。危ないから。",
           "removedTokens": [
-            "待て。今はまだそれに触らないで。危ないから。"
+            "て。"
           ],
           "pauseMarkers": 0,
+          "joinSpaces": false,
           "annotatedVerbatim": [
             {
-              "token": "待て。今はまだそれに触らないで。危ないから。",
+              "token": "待",
+              "status": "kept"
+            },
+            {
+              "token": "て。",
               "status": "stripped"
+            },
+            {
+              "token": "今はまだそれに触らないで。危ないから。",
+              "status": "kept"
             }
           ]
         }
@@ -502,6 +516,7 @@
             "어,"
           ],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "어,",
@@ -679,6 +694,7 @@
           "smartText": "괜찮아요. 천천히 하셔도 돼요. 우리가 같이 차근차근 해결하면 돼요.",
           "removedTokens": [],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "괜찮아요.",
@@ -773,8 +789,8 @@
         "expressive": {
           "ok": true,
           "audioUrl": "/assets/clips/ko-reassurance-expressive-en.wav",
-          "sha256": "add9da2b0d1b99e4e3542f9005440dcff5361c2faaf5e5dfcb37b91ab64c80ee",
-          "translatedText": "It's okay. You can take your time. We'll solve it together, step"
+          "sha256": "b1297d45e8bba4ccbdaa4d6fe6efe625d35ad25cdb664d35ec8ce9580ba5d990",
+          "translatedText": "It's okay. You can take your time. We'll solve it together, step by step."
         },
         "flat": {
           "ok": true,
@@ -879,9 +895,10 @@
           "verbatimText": "हां, हां बिल्कुल सब एकदम बढ़िया चल रहा है, सच में बहुत बढ़िया।",
           "smartText": "हाँ, बिल्कुल सब एकदम बढ़िया चल रहा है, सच में बहुत बढ़िया।",
           "removedTokens": [
-            "है,"
+            "हां"
           ],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "हां,",
@@ -889,7 +906,7 @@
             },
             {
               "token": "हां",
-              "status": "kept"
+              "status": "stripped"
             },
             {
               "token": "बिल्कुल",
@@ -917,7 +934,7 @@
             },
             {
               "token": "है,",
-              "status": "stripped"
+              "status": "kept"
             },
             {
               "token": "सच",
@@ -1094,6 +1111,7 @@
           "smartText": "रुको, अभी आगे मत बढ़ो. पहले नीचे देखो, वहां रास्ता बंद है.",
           "removedTokens": [],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "रुको,",
@@ -1297,6 +1315,7 @@
           "smartText": "Sí, está bien. Así nos va a salir muy bien todo.",
           "removedTokens": [],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "Sí,",
@@ -1506,6 +1525,7 @@
           "smartText": "Tranquilo, no hay ninguna prisa. Tómate tu tiempo, lo vamos a resolver juntos.",
           "removedTokens": [],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "Tranquilo,",
@@ -1703,6 +1723,7 @@
           "smartText": "Ah oui, franchement, c'est une vraie réussite. Chapeau bas.",
           "removedTokens": [],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "Ah",
@@ -1909,6 +1930,7 @@
           "smartText": "C'est vraiment gentil de proposer, mais là, honnêtement, ça va être un peu compliqué.",
           "removedTokens": [],
           "pauseMarkers": 0,
+          "joinSpaces": true,
           "annotatedVerbatim": [
             {
               "token": "C'est",

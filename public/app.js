@@ -12,6 +12,8 @@ const state = {
   guessesByClip: new Map(),
   eli5: false,
   motionPaused: false,
+  waveformPeaks: [],
+  waveformRafId: null,
   liveAudioBlob: null,
   livePreviewUrl: null,
   liveSmartTranscript: '',
@@ -51,6 +53,7 @@ function initHeaderControls() {
       safeSetStorage('wtw-color-scheme', target);
       metaScheme.content = target;
     }
+    requestAnimationFrame(() => renderWaveformCanvas($('source-waveform'), getAudioProgress($('source-audio'))));
   });
 
   window.addEventListener('storage', (e) => {
@@ -76,6 +79,9 @@ function initHeaderControls() {
   const dialog = $('methods-dialog');
   $('methods-btn').addEventListener('click', () => dialog.showModal());
   $('close-methods-btn').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) dialog.close();
+  });
 }
 
 function safeGetStorage(key) {
@@ -156,8 +162,14 @@ async function loadPack() {
 
   if (!data.liveStudioConfigured) {
     $('live-unavailable-alert').hidden = false;
+    $('record-btn').disabled = true;
+    $('record-btn').textContent = 'Live Studio paused';
+    $('wav-file-input').disabled = true;
+    $('live-source-lang').disabled = true;
+    $('live-target-lang').disabled = true;
     $('run-live-audit-btn').disabled = true;
     $('run-live-translate-btn').disabled = true;
+    document.querySelector('.studio-controls')?.classList.add('is-disabled');
   }
 
   if (!data.packReady || !data.clips?.length) {
@@ -229,7 +241,8 @@ function selectClip(clipId) {
   const clip = getCurrentClip();
   if (!clip) return;
 
-  // Reset audio player
+  // Reset all audio players when switching clips
+  pauseOtherAudio(null);
   const audio = $('source-audio');
   audio.pause();
   audio.src = clip.audioUrl;
@@ -357,6 +370,8 @@ function renderReveal(clip) {
   }
 
   $('gap-score-value').textContent = `${clip.ablation.transcriptGapPct}%`;
+  const flipBadge = $('gap-flip-badge');
+  if (flipBadge) flipBadge.hidden = !clip.ablation.decisionFlipped;
   $('gap-explanation').textContent = state.eli5
     ? clip.explanation?.eli5Summary || clip.explanation?.researchSummary || ''
     : clip.explanation?.researchSummary || '';
@@ -367,9 +382,10 @@ function renderReveal(clip) {
   verbatimEl.setAttribute('lang', clip.langTag);
   verbatimEl.innerHTML = '';
   const tokens = clip.transcription?.diff?.annotatedVerbatim || [];
+  const joinSpaces = clip.transcription?.diff?.joinSpaces !== false;
   if (tokens.length > 0) {
     tokens.forEach((item, idx) => {
-      if (idx > 0) verbatimEl.appendChild(document.createTextNode(' '));
+      if (idx > 0 && joinSpaces) verbatimEl.appendChild(document.createTextNode(' '));
       if (item.status === 'stripped') {
         const mark = document.createElement('span');
         mark.className = 'token-stripped';
@@ -398,19 +414,24 @@ function renderReveal(clip) {
   smartEl.textContent = clip.transcription?.smartText || clip.script;
 
   const removed = clip.transcription?.diff?.removedTokens || [];
+  const removedSummary = joinSpaces ? removed.join(', ') : removed.join('');
   $('stripped-note').textContent = removed.length > 0
-    ? `Smart cleanup removed or altered: ${removed.join(', ')}`
+    ? `Smart cleanup removed or altered: ${removedSummary}`
     : 'Verbatim and smart transcripts matched on text — any gap below comes purely from vocal rhythm, pauses, and pitch.';
 
-  // Word timestamps
+  // Word timestamps (render only when real non-zero offsets were returned)
   const timingRow = $('word-timing-row');
   timingRow.innerHTML = '';
   const words = (clip.transcription?.words || []).slice(0, 14);
-  for (const w of words) {
-    const chip = document.createElement('span');
-    chip.className = 'timing-chip';
-    chip.textContent = `${w.word} (${w.startSec}s)`;
-    timingRow.appendChild(chip);
+  const hasRealTimings = words.some((w) => Number(w.startSec) > 0 || Number(w.endSec) > 0);
+  timingRow.hidden = !hasRealTimings;
+  if (hasRealTimings) {
+    for (const w of words) {
+      const chip = document.createElement('span');
+      chip.className = 'timing-chip';
+      chip.textContent = `${w.word} (${w.startSec}s)`;
+      timingRow.appendChild(chip);
+    }
   }
 
   renderAblationCards($('ablation-cards'), clip.ablation);
@@ -502,30 +523,99 @@ function renderAblationTable(tbody, ablation) {
   }
 }
 
+function pauseOtherAudio(activeAudio) {
+  document.querySelectorAll('audio').forEach((el) => {
+    if (el !== activeAudio && !el.paused) {
+      el.pause();
+    }
+  });
+}
+
+function getAudioProgress(audio) {
+  if (!audio || !Number.isFinite(audio.duration) || audio.duration <= 0) return 0;
+  return Math.max(0, Math.min(1, audio.currentTime / audio.duration));
+}
+
 function initActControls() {
   const audio = $('source-audio');
   const playBtn = $('source-play-btn');
+  const canvas = $('source-waveform');
+
+  // Ensure no two audio tracks ever overlap, and highlight active A/B translation cards
+  document.querySelectorAll('audio').forEach((el) => {
+    const abCard = el.closest('.ab-card');
+    el.addEventListener('play', () => {
+      pauseOtherAudio(el);
+      abCard?.classList.add('is-playing');
+    });
+    const clearHighlight = () => abCard?.classList.remove('is-playing');
+    el.addEventListener('pause', clearHighlight);
+    el.addEventListener('ended', clearHighlight);
+  });
+
+  const stopWaveformLoop = () => {
+    if (state.waveformRafId) {
+      cancelAnimationFrame(state.waveformRafId);
+      state.waveformRafId = null;
+    }
+  };
+
+  const tickWaveform = () => {
+    renderWaveformCanvas(canvas, getAudioProgress(audio));
+    if (!audio.paused && !audio.ended) {
+      state.waveformRafId = requestAnimationFrame(tickWaveform);
+    } else {
+      state.waveformRafId = null;
+    }
+  };
 
   playBtn.addEventListener('click', () => {
     if (audio.paused) {
-      audio.currentTime = 0;
+      if (audio.ended || audio.currentTime >= (audio.duration || 0) - 0.05) {
+        audio.currentTime = 0;
+      }
       audio.play().catch(() => {});
     } else {
       audio.pause();
     }
   });
 
+  canvas.addEventListener('click', (e) => {
+    if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+    const rect = canvas.getBoundingClientRect();
+    const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+    audio.currentTime = ratio * audio.duration;
+    renderWaveformCanvas(canvas, ratio);
+    if (audio.paused) {
+      audio.play().catch(() => {});
+    }
+  });
+
   audio.addEventListener('play', () => {
     playBtn.innerHTML = '<span aria-hidden="true">⏸</span> Pause clip';
     $('clip-status').textContent = 'Playing…';
+    const reduceMotion = state.motionPaused || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion) {
+      stopWaveformLoop();
+      state.waveformRafId = requestAnimationFrame(tickWaveform);
+    }
+  });
+  audio.addEventListener('timeupdate', () => {
+    if (!state.waveformRafId) {
+      renderWaveformCanvas(canvas, getAudioProgress(audio));
+    }
   });
   audio.addEventListener('pause', () => {
+    stopWaveformLoop();
     playBtn.innerHTML = '<span aria-hidden="true">▶</span> Play voice clip';
     $('clip-status').textContent = 'Paused';
+    renderWaveformCanvas(canvas, getAudioProgress(audio));
   });
   audio.addEventListener('ended', () => {
+    stopWaveformLoop();
     playBtn.innerHTML = '<span aria-hidden="true">↻</span> Replay clip';
     $('clip-status').textContent = 'Finished — pick a stance below';
+    renderWaveformCanvas(canvas, 1);
   });
 
   $('reveal-btn').addEventListener('click', () => {
@@ -562,7 +652,30 @@ function initActControls() {
 
 /* -------------------- Canvas Waveform Drawing -------------------- */
 
+function renderWaveformCanvas(canvas, progress = 0) {
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  const peaks = state.waveformPeaks;
+  if (!peaks || peaks.length === 0) return;
+
+  const bars = peaks.length;
+  const mid = canvas.height / 2;
+  const barW = canvas.width / bars;
+  const styles = getComputedStyle(document.documentElement);
+  const accentColor = styles.getPropertyValue('--accent').trim() || '#0f4c4c';
+  const unplayedColor = styles.getPropertyValue('--border-strong').trim() || '#c9b0a4';
+  const playedCutoff = Math.round(progress * bars);
+
+  for (let i = 0; i < bars; i++) {
+    const h = Math.max(4, peaks[i] * (canvas.height - 10));
+    ctx.fillStyle = progress > 0 && i >= playedCutoff ? unplayedColor : accentColor;
+    ctx.fillRect(i * barW + 2, mid - h / 2, Math.max(2, barW - 4), h);
+  }
+}
+
 async function drawWaveformFromUrl(url, canvas) {
+  state.waveformPeaks = [];
   const ctx = canvas.getContext('2d');
   ctx.clearRect(0, 0, canvas.width, canvas.height);
   try {
@@ -575,11 +688,7 @@ async function drawWaveformFromUrl(url, canvas) {
 
     const bars = 68;
     const step = Math.max(1, Math.floor(data.length / bars));
-    const mid = canvas.height / 2;
-    const barW = canvas.width / bars;
-    const accentColor = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#0f4c4c';
-
-    ctx.fillStyle = accentColor;
+    const peaks = [];
     for (let i = 0; i < bars; i++) {
       let peak = 0;
       const start = i * step;
@@ -587,9 +696,10 @@ async function drawWaveformFromUrl(url, canvas) {
         const v = Math.abs(data[start + j] || 0);
         if (v > peak) peak = v;
       }
-      const h = Math.max(4, peak * (canvas.height - 10));
-      ctx.fillRect(i * barW + 2, mid - h / 2, Math.max(2, barW - 4), h);
+      peaks.push(peak);
     }
+    state.waveformPeaks = peaks;
+    renderWaveformCanvas(canvas, 0);
   } catch {
     // Graceful silent fallback if audio decode unavailable
   }

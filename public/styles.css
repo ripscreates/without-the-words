@@ -160,14 +160,16 @@ body {
   font: inherit;
   cursor: pointer;
   border-radius: var(--radius-pill);
-  min-block-size: 40px;
-  padding: 0.45rem 1rem;
+  min-block-size: 44px;
+  padding: 0.5rem 1.05rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
   font-weight: 600;
   font-size: 0.88rem;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 
@@ -283,8 +285,8 @@ body {
 
 .stage-caption {
   font-family: var(--font-mono);
-  font-size: 9.5px;
-  letter-spacing: 0.08em;
+  font-size: 8.4px;
+  letter-spacing: 0.05em;
   fill: var(--ink-muted);
   font-weight: 600;
 }
@@ -378,14 +380,16 @@ body {
 .lang-btn, .clip-btn {
   font: inherit;
   cursor: pointer;
-  min-block-size: 40px;
-  padding: 0.45rem 0.9rem;
+  min-block-size: 44px;
+  padding: 0.5rem 0.95rem;
   border-radius: var(--radius-pill);
   border: 1.5px solid var(--border-strong);
   background: var(--surface-elevated);
   color: var(--ink);
   font-weight: 600;
   font-size: 0.88rem;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .lang-btn[aria-pressed="true"], .clip-btn[aria-pressed="true"] {
@@ -478,6 +482,8 @@ body {
   border-radius: 8px;
   background: var(--surface-elevated);
   border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  touch-action: manipulation;
 }
 
 .player-meta {
@@ -588,6 +594,26 @@ body {
   border: 1.5px solid var(--accent);
   border-radius: var(--radius-md);
   padding: 1rem 1.15rem;
+}
+
+.gap-metric-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.flip-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: var(--wine);
+  color: #ffffff;
 }
 
 .gap-number {
@@ -784,6 +810,11 @@ body {
   border: 2px solid var(--accent);
 }
 
+.ab-card.is-playing {
+  box-shadow: 0 0 0 3px var(--accent-soft);
+  border-color: var(--accent);
+}
+
 .ab-tag {
   margin: 0;
   font-size: 0.84rem;
@@ -798,6 +829,10 @@ body {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 1rem 1.15rem;
+}
+
+.studio-controls.is-disabled {
+  opacity: 0.62;
 }
 
 .record-box, .upload-box, .preview-strip, .progress-row {
@@ -830,8 +865,8 @@ body {
 
 .field-group select {
   font: inherit;
-  min-block-size: 40px;
-  padding: 0.4rem 0.7rem;
+  min-block-size: 44px;
+  padding: 0.45rem 0.75rem;
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--border-strong);
   background: var(--surface-elevated);
@@ -877,6 +912,8 @@ body {
 /* Native Dialog */
 .r4h-dialog {
   width: min(680px, calc(100% - 2rem));
+  max-block-size: 85dvh;
+  overflow: auto;
   border: 1.5px solid var(--border-strong);
   border-radius: var(--radius-lg);
   padding: 0;
